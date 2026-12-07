@@ -1,0 +1,4132 @@
+The following characteristics are already included in the WQP codes cfg file: 
+Apparent color
+Color
+True color
+
+
+The following characteristics might be relevant to the selected parameter and are not included in the WQP codes cfg file: 
+10,11-Dihydro-10-hydroxy Carbamazepine
+10:2 Fluorotelomer sulfonic acid
+1,1,1,2-Tetrachloroethane
+1,1,1-Trichloro-2-propanone
+1,1,1-Trichloroethane
+1,1,1-trichloropentane
+1,1,2,2-Tetrachloroethane
+1,1,2,2-Tetrachloroethane-d2
+1,1'-(2-chloroethylidene)bis(4-chlorobenzene)
+1,12-Dodecanediamine
+1,1,2-Trichloroethane
+1,1,3,3-Tetramethyl-1,3,5-trisilacyclohexane
+1,16-hexadecalactone
+11-chloroeicosafluoro-3-oxaundecane-1-sulfonate
+11-Chloroeicosafluoro-3-oxaundecane-1-sulfonate
+11-chloroeicosafluoro-3-oxaundecane-1-sulfonic acid
+1,1-Dichloroethane
+1,1-Dichloroethene
+1,1-Dichloroethene-d2
+1,1-Dichloroethylene
+1,1-Dichloropropane
+1,1-Dichloropropanone
+1,1-Dichloropropene
+(+/-)11-nor-9-carboxy-delta-THC
+1,1'-Oxybis[3-chloropropane]
+11-Tricosene
+1,2,3,4/2,3,6,7-Tetrachloronaphthalene
+1,2,3,4,5,6-Hexachlorocyclohexane
+1,2,3,4,5,6-Hexachloronaphthalene
+1,2,3,4,6,7/1,2,3,5,6,7-Hexachloronaphthalene
+1,2,3,4,6,7,8,9-Octachlorodibenzofuran
+1,2,3,4,6,7,8,9-Octachlorodibenzo-p-dioxin
+1,2,3,4,6,7,8-Heptachlorodibenzofuran
+1,2,3,4,6,7,8-Heptachlorodibenzofuran-C13
+1,2,3,4,6,7,8-Heptachlorodibenzo-p-dioxin
+1,2,3,4,6,7,8-Heptachlorodibenzo-p-dioxin-C13
+1,2,3,4,7,8,9-Heptachlorodibenzofuran
+1,2,3,4,7,8-Hexachlorodibenzofuran
+1,2,3,4,7,8-Hexachlorodibenzofuran-C13
+1,2,3,4,7,8-Hexachlorodibenzo-p-dioxin
+1,2,3,4,7,8-Hexachlorodibenzo-p-dioxin-C13
+1,2,3,4-Tetrachlorobenzene
+1,2,3,4-Tetrachlorodibenzo-p-dioxin-C13
+1,2,3,4-Tetrachloronaphthalene
+1,2,3,5,6,8-Hexachloronaphthalene
+1,2,3,5,7,8-Hexachloronaphthalene
+1,2,3,5-Tetrachlorobenzene
+1,2,3,6,7,8-Hexachlorodibenzofuran
+1,2,3,6,7,8-Hexachlorodibenzofuran-C13
+1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin
+1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin-C13
+1,2,3,6,7,8-Hexachloronaphthalene
+1,2,3,6,7-Pentachloronaphthalene
+1,2,3,7,8,9-Hexachlorodibenzofuran
+1,2,3,7,8,9-Hexachlorodibenzofuran-C13
+1,2,3,7,8,9-Hexachlorodibenzo-p-dioxin
+1,2,3,7,8,9-Hexachlorodibenzo-p-dioxin-C13
+1,2,3,7,8-Pentachlorodibenzofuran
+1,2,3,7,8-Pentachlorodibenzofuran-C13
+1,2,3,7,8-Pentachlorodibenzo-p-dioxin
+1,2,3,7,8-Pentachlorodibenzo-p-dioxin-C13
+1,2,3,8-Tetrachloronaphthalene
+1,2,3-Trichlorobenzene
+1,2,3-Trichloropropane
+1,2,3-Trichloropropene
+1,2,4,5,6,8/1,2,4,5,7,8-Hexachloronaphthalene
+1,2,4,5-Tetrachlorobenzene
+1,2,4-Trichlorobenzene
+1,2,5,6-Tetrachloronaphthalene
+1,2,6,7-tetrachlorodibenzofuran
+1,2-Benzenedicarboxamide, N2-[1,1-dimethyl-2-(methylsulfonyl)ethyl]-3-iodo-N1-[2-methyl-4-[1,2,2,2-tetrafluoro-1-(trifluoromethyl)ethyl]phenyl]-
+1,2-Benzenedicarboxylic acid, 4,4'-carbonylbis-, tricesium salt
+12-Chlorodehydroabietic acid
+1,2-Dehydro-3-methylcholanthrene
+1,2-Dibromo-3-chloropropane
+1,2-Dichlorobenzene-d4
+1,2-Dichloroethane
+1,2-Dichloroethane-d4
+1,2-Dichloroethylene
+1,2-Dichloronaphthalene
+1,2-Dichloropropane
+1,2-Dichloropropane-d6
+1,2-Dichloropropene
+1,2-Octanediol
+1,3,4,6,7,8-Hexahydro-4,6,6,7,8,8-hexamethylcyclopenta[g]-2-benzopyran
+1-(3,4-dichlorophenyl)-3-methyl urea
+1,3,5,7-Tetrachloronaphthalene
+1,3,5-Triazine-2,4(1H,3H)-dione, 3-cyclohexyl-1-methyl-6-(methylamino)-
+1,3,5-Trichlorobenzene
+1,3,5-Trinitroso-1,3,5-triazacyclohexane
+1,3,6-Trioxocane
+13-C12-2,2',4,5,5'-PeCB
+13C1-D2-Hydrochlorothiazide
+13C1-d3-Chlortetracycline
+13C1-D3-Erythromycin-H2O
+13C2-4:2 FTS
+13C2-6:2 FTS
+13C2-8:2 FTS
+13C2-PFDoA
+13C2-PFTeDA
+13C3-Flumequine
+13C3-HFPO-DA
+13C3-PFBS
+13C3-PFHxS
+13C4-Cloxacillin
+13C4-PFBA
+13C4-PFHpA
+13C5-PFHxA
+13C5-PFPeA
+13C6-Ibuprofen
+13C6-PFDA
+13C6-Sulfachloropyridazine
+13C6-Triclosan
+13C7-PFUnA
+13C8-PFOA
+13C8-PFOS
+13C8-PFOSA
+13C9-PFNA
+13C-Chlordane
+13C-Chlor_tox
+13C-gHCH (Lindane)
+13C-Lindane
+13C-p,p'-DDE
+13C-Triclosan
+1,3-Dichlorobenzene
+1,3-Dichloropropane
+1,3-Dichloropropene
+1-3-Dicyclohexylurea
+1,3-Dinitroso-5-nitro-1,3,5-triazacyclohexane
+1,4,5,8-Tetrachloronaphthalene
+14-Chlorodehydroabietic acid
+1,4-Cineole
+1,4-Dichloro-2-butene
+1,4-Dichloro-2-butyne
+1,4-Dichlorobenzene-d4
+1,4-Dichlorobutane
+1,4-Dichloronaphthalene
+1,4-Dimethoxyanthracene
+1,5-Dichloronaphthalene
+1,6-Anhydro-beta-D-glucopyranose-13C6
+17.beta.-Estradiol-13,14,15,16,17,18-13C6
+17-beta-Estradiol 17-glucuronide
+1-(Aminomethyl)cyclohexaneacetic acid
+1-Bromo-2-chloroethane
+1-Bromo-3-chloropropane-d6
+1-Butanesulfonic acid, 1,1,2,2,3,3,4,4,4-nonafluoro-, potassium salt (1:1)
+1-Butyne, 3-chloro-3-methyl-
+1-Chlorobutane
+1-chloroeicosafluoro-3-oxaundecane-1-sulfonate
+1-Chlorohexane
+1-Chloronaphthalene
+1-Chloropropane
+1-Cyclohexene-1-carboxaldehyde, 2,6,6-trimethyl-
+1-Cyclopentyl-4-n-octyldodecane
+1-Decanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heneicosafluoro-
+1-Eicosanol
+1H,1H, 2H, 2H-Perfluorodecane sulfonic acid***retired***use Fluorotelomer sulfonate 8:2
+1H,1H, 2H, 2H-Perfluorohexane sulfonic acid***retired***use Fluorotelomer sulfonate 4:2
+1H-Benzimidazole-5-sulfonic acid, 2-phenyl-
+1H-Benzotriazole, 5-chloro-
+1-Heptanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,7-pentadecafluoro-
+1-Heptanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,7-pentadecafluoro-,sodium salt (1:1)
+1-Hexadecene
+1-Hexanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluoro-, ion(1-)
+1-Hexanesulfonic acid, 3,3,4,4,5,5,6,6,6-nonafluoro-***retired***use Fluorotelomer sulfonate 4:2
+1H-Pyrazole-3-carboxamide, 5-amino-1-[2,6-dichloro-4-(trifluoromethyl)phenyl]-4-[(trifluoromethyl)sulfinyl]-
+1-methyl-2-propyl-Cyclohexane
+1-Methylanthracene
+1-Methylchrysene
+1-Nitroso-3,5-dinitro-1,3,5-triazacyclohexane
+1-Nonadecene
+1-Octanesulfonamide, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluoro-N-methyl-, reaction products with benzene-chlorine-sulfur chloride (S2Cl2) reaction products chlorides
+1-Octanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluoro-, sodium salt (1:1)
+1-Octanesulfonic acid, 3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-
+1-Octanesulfonic acid, 3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-***retired***use 6:2 Fluorotelomer sulfonate acid
+1-Octanol
+1-Pentanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,5-undecafluoro-, potassium salt
+1-Propanesulfonic acid, 1,1,2,2,3,3,3-heptafluoro-
+1rs Cis-Permethrin
+1-Tailed Critical (H)
+1-Tailed Critical (W)
+1-Tetradecene
+2,2'-[1,2 ethanediylbis(oxy)]bis-ethanol diacetate
+2,2',3,3',4,4',5,5',6-Nonachlorobiphenyl
+2,2',3,3',4,4',5,5'-Octachlorobiphenyl
+2,2',3,3',4,4',5,6,6'-Nonachlorobiphenyl
+2,2',3,3',4,4',5,6-Octachlorobiphenyl
+2,2',3,3',4,4',5,6'-Octachlorobiphenyl
+2,2',3,3',4,4',5,6-Octachorobiphenyl
+2,2',3,3',4,4',5-Heptachlorobiphenyl
+2,2',3,3',4,4',6,6'-Octachlorobiphenyl
+2,2',3,3',4,4',6-Heptachlorobiphenyl
+2,2',3,3',4,4'-Hexachlorobiphenyl
+2,2',3,3',4,5,5',6,6'-Nonachlorobiphenyl
+2,2',3,3',4,5,5',6-Octabromodiphenyl ether
+2,2',3,3',4,5,5',6-Octachlorobiphenyl
+2,2',3,3',4,5,5',6'-Octachlorobiphenyl
+2,2',3,3',4,5,5'-Heptachlorobiphenyl
+2,2`,3,3`,4,5`,6,6`-Octabromodiphenyl ether
+2,2',3,3',4,5,6,6'-Octachlorobiphenyl
+2,2',3,3',4,5',6,6'-Octachlorobiphenyl
+2,2',3,3',4,5,6-Heptachlorobiphenyl
+2,2',3,3',4,5,6'-Heptachlorobiphenyl
+2,2',3,3',4,5',6-Heptachlorobiphenyl
+2,2',3,3',4,5',6'-Heptachlorobiphenyl
+2,2',3,3',4',5,6-Heptachlorobiphenyl
+2,2',3,3',4,5-Hexachlorobiphenyl
+2,2',3,3',4,5'-Hexachlorobiphenyl
+2,2',3,3',4,6,6'-Heptachlorobiphenyl
+2,2',3,3',4,6-Hexachlorobiphenyl
+2,2',3,3',4,6'-Hexachlorobiphenyl
+2,2',3,3',4-Pentachlorobiphenyl
+2,2',3,3',5,5',6,6'-Octachlorobiphenyl
+2,2',3,3',5,5',6,6'-Octachlorobiphenyl-C13
+2,2',3,3',5,5',6-Heptachlorobiphenyl
+2,2',3,3',5,5',6-Heptachlorobiphenyl-C13
+2,2',3,3',5,5'-Hexachlorobiphenyl
+2,2',3,3',5,6,6'-Heptachlorobiphenyl
+2,2',3,3',5,6-Hexachlorobiphenyl
+2,2',3,3',5,6'-Hexachlorobiphenyl
+2,2',3,3',5-Pentachlorobiphenyl
+2,2',3,3',6,6'-Hexachlorobiphenyl
+2,2',3,3',6-Pentachlorobiphenyl
+2,2',3,3'-Tetrachlorobiphenyl
+2,2',3,4,4',5,5',6-OCBDE
+2,2`,3,4,4`,5,5`,6-Octabromodiphenyl ether
+2,2',3,4,4',5,5',6-Octachlorobiphenyl
+2,2',3,4,4',5,5'-Heptachlorobiphenyl
+2,2`,3,4,4`,5,6,6`-Octabromodiphenyl ether
+2,2',3,4,4',5,6,6'-Octachlorobiphenyl
+2,2',3,4,4',5,6-Heptachlorobiphenyl
+2,2',3,4,4',5,6'-Heptachlorobiphenyl
+2,2',3,4,4',5',6-Heptachlorobiphenyl
+2,2',3,4,4',5-Hexachlorobiphenyl
+2,2',3,4,4',5'-Hexachlorobiphenyl
+2,2',3,4,4',6,6'-Heptachlorobiphenyl
+2,2',3,4,4',6-Hexachlorobiphenyl
+2,2',3,4,4',6'-Hexachlorobiphenyl
+2,2',3,4,4'-Pentachlorobiphenyl
+2,2',3,4,5,5',6-Heptachlorobiphenyl
+2,2',3,4',5,5',6-Heptachlorobiphenyl
+2,2',3,4,5,5'-Hexachlorobiphenyl
+2,2',3,4',5,5'-Hexachlorobiphenyl
+2,2',3,4,5,6,6'-Heptachlorobiphenyl
+2,2',3,4',5,6,6'-Heptachlorobiphenyl
+2,2',3,4,5,6-Hexachlorobiphenyl
+2,2',3,4,5,6'-Hexachlorobiphenyl
+2,2',3,4,5',6-Hexachlorobiphenyl
+2,2',3,4',5,6-Hexachlorobiphenyl
+2,2',3,4',5,6'-Hexachlorobiphenyl
+2,2',3,4',5',6-Hexachlorobiphenyl
+2,2',3,4,5-Pentachlorobiphenyl
+2,2',3,4,5'-Pentachlorobiphenyl
+2,2',3,4',5-Pentachlorobiphenyl
+2,2',3,4',5'-Pentachlorobiphenyl
+2,2',3',4,5-Pentachlorobiphenyl
+2,2',3,4,6,6'-Hexachlorobiphenyl
+2,2',3,4',6,6'-Hexachlorobiphenyl
+2,2',3,4,6-Pentachlorobiphenyl
+2,2',3,4,6'-Pentachlorobiphenyl
+2,2',3,4',6-Pentachlorobiphenyl
+2,2',3,4',6'-Pentachlorobiphenyl
+2,2',3',4,6-Pentachlorobiphenyl
+2,2',3,4-Tetrachlorobiphenyl
+2,2',3,4'-Tetrachlorobiphenyl
+2,2',3,5,5',6-Hexachlorobiphenyl
+2,2',3,5,5'-Pentachlorobiphenyl
+2,2',3,5,6,6'-Hexachlorobiphenyl
+2,2',3,5,6-Pentachlorobiphenyl
+2,2',3,5,6'-Pentachlorobiphenyl
+2,2',3,5',6-Pentachlorobiphenyl
+2,2',3,5-Tetrachlorobiphenyl
+2,2',3,5'-Tetrachlorobiphenyl
+2,2',3,6,6'-Pentachlorobiphenyl
+2,2',3,6-Tetrachlorobiphenyl
+2,2',3,6'-Tetrachlorobiphenyl
+2,2',3-Trichlorobiphenyl
+2,2',4,4',5,5'-Hexachlorobiphenyl
+2,2',4,4',5,6'-Hexachlorobiphenyl
+2,2',4,4',5',6-Hexachlorobiphenyl
+2,2',4,4',5-Pentachlorobiphenyl
+2,2',4,4',6,6'-Hexachlorobiphenyl
+2,2',4,4',6-Pentachlorobiphenyl
+2,2',4,4'-Tetrachlorobiphenyl
+2,2',4,5,5'-Pentachlorobiphenyl
+2,2,4,5,6,7,8,8-Octachloro-2,3,3a,4,7,7a-hexahydro-4,7-methano-1H-indene
+2,2',4,5,6'-Pentachlorobiphenyl
+2,2',4,5',6-Pentachlorobiphenyl
+2,2',4,5-Tetrachlorobiphenyl
+2,2',4,5'-Tetrachlorobiphenyl
+2,2',4,6,6'-Pentachlorobiphenyl
+2,2',4,6-Tetrachlorobiphenyl
+2,2',4,6'-Tetrachlorobiphenyl
+2,2',4-Trichlorobiphenyl
+2,2',5,5'-Tetrachlorobiphenyl
+2,2',5,6'-Tetrachlorobiphenyl
+2,2',5-Trichlorobiphenyl
+2,2',6,6'-Tetrachlorobiphenyl
+2,2',6-Trichlorobiphenyl
+2,2-Bis(chloromethyl)-1,3-propanediyl bis[bis(2-chloroethyl)phosphate]
+2,2'-Dichlorobiphenyl
+2,2-Dichlorocyclopropyl phenyl sulfone
+2,2-Dichloropropane
+2-[(2-Ethyl-6-methylphenyl)amino]-2-oxoethanesulfonic acid
+2,2-Oxybis(2-chloropropane)
+2,3,3,3-Tetrafluoro-2-(1,1,2,2,3,3,3-heptafluoropropoxy)-13C3-propanoic acid
+2,3,3`,4,4`,5,5`,6-Octabromodiphenyl ether
+2,3,3',4,4',5,5',6-Octachlorobiphenyl
+2,3,3',4,4',5,5'-Heptachlorobiphenyl
+2,3,3',4,4',5,6-Heptachlorobiphenyl
+2,3,3',4,4',5',6-Heptachlorobiphenyl
+2,3,3',4,4',5-Hexachlorobiphenyl
+2,3,3',4,4',5'-Hexachlorobiphenyl
+2,3,3',4,4',6-Hexachlorobiphenyl
+2,3,3',4,4'-Pentachlorobiphenyl
+2,3,3',4,5,5',6-Heptachlorobiphenyl
+2,3,3',4',5,5',6-Heptachlorobiphenyl
+2,3,3',4,5,5'-Hexachlorobiphenyl
+2,3,3',4',5,5'-Hexachlorobiphenyl
+2,3,3',4,5,6-Hexachlorobiphenyl
+2,3,3',4,5',6-Hexachlorobiphenyl
+2,3,3',4',5,6-Hexachlorobiphenyl
+2,3,3',4',5',6-Hexachlorobiphenyl
+2,3,3',4,5-Pentachlorobiphenyl
+2,3,3',4,5'-Pentachlorobiphenyl
+2,3,3',4',5-Pentachlorobiphenyl
+2,3,3',4',5'-Pentachlorobiphenyl
+2,3,3',4,6-Pentachlorobiphenyl
+2,3,3',4',6-Pentachlorobiphenyl
+2,3,3',4-Tetrachlorobiphenyl
+2,3,3',4'-Tetrachlorobiphenyl
+2,3,3',5,5',6-Hexachlorobiphenyl
+2,3,3',5,5'-Pentachlorobiphenyl
+2,3,3',5,5'-Pentachlorobiphenyl-C13
+2,3,3',5,6-Pentachlorobiphenyl
+2,3,3',5',6-Pentachlorobiphenyl
+2,3,3',5-Tetrachlorobiphenyl
+2,3,3',5'-Tetrachlorobiphenyl
+2,3,3',6-Tetrachlorobiphenyl
+2,3,3-Trichloro-2-propene-1-sulfonic acid (sodium salt)
+2,3,3'-Trichlorobiphenyl
+2,3',4,4',5,5'-Hexachlorobiphenyl
+2,3,4,4',5,6-Hexachlorobiphenyl
+2,3',4,4',5',6-Hexachlorobiphenyl
+2,3,4,4',5-Pentachlorobiphenyl
+2,3',4,4',5-Pentachlorobiphenyl
+2,3',4,4',5'-Pentachlorobiphenyl
+2,3,4,4',6-Pentachlorobiphenyl
+2,3',4,4',6-Pentachlorobiphenyl
+2,3,4,4'-Tetrachlorobiphenyl
+2,3',4,4'-Tetrachlorobiphenyl
+2,3',4,5,5'-Pentachlorobiphenyl
+2,3',4',5,5'-Pentachlorobiphenyl
+2,3,4,5,6-Pentachlorobiphenyl
+2,3,4',5,6-Pentachlorobiphenyl
+2,3',4,5',6-Pentachlorobiphenyl
+2,3',4',5',6-Pentachlorobiphenyl
+2',3,4,5,6'-Pentachlorobiphenyl
+2,3,4,5,6-pentachloro-p-terphenyl
+2,3,4,5-Tetrachlorobiphenyl
+2,3,4',5-Tetrachlorobiphenyl
+2,3',4,5-Tetrachlorobiphenyl
+2,3',4,5'-Tetrachlorobiphenyl
+2,3',4',5-Tetrachlorobiphenyl
+2,3',4',5'-Tetrachlorobiphenyl
+2,3,4,5-Tetrachlorophenol
+2,3,4,6,7,8-Hexachlorodibenzofuran
+2,3,4,6,7,8-Hexachlorodibenzofuran-C13
+2,3,4,6-Tetrachlorobiphenyl
+2,3,4',6-Tetrachlorobiphenyl
+2,3',4,6-Tetrachlorobiphenyl
+2,3',4',6-Tetrachlorobiphenyl
+2,3,4,6-Tetrachlorophenol
+2,3,4,6-Tetrachlorophenol/2,3,5,6-Tetrachlorophenol
+2,3,4,7,8-Pentachlorodibenzofuran
+2,3,4,7,8-Pentachlorodibenzofuran-C13
+2,3,4-Trichlorobiphenyl
+2,3,4'-Trichlorobiphenyl
+2,3',4-Trichlorobiphenyl
+2,3',4'-Trichlorobiphenyl
+2',3,4-Trichlorobiphenyl
+2,3',5,5'-Tetrachlorobiphenyl
+2,3,5,6-Tetrachlorobiphenyl
+2,3',5',6-Tetrachlorobiphenyl
+2,3,5,6-Tetrachlorophenol
+2,3,5-Trichlorobiphenyl
+2,3',5-Trichlorobiphenyl
+2,3',5'-Trichlorobiphenyl
+2,3,6,7-Tetrachloronaphthalene
+2,3,6-Trichloro-5-cyano-4-hydroxybenzamide
+2,3,6-Trichlorobiphenyl
+2,3',6-Trichlorobiphenyl
+2,3,6-Trichlorophenol
+2,3,7,8-Tetrachlorodibenzofuran
+2,3,7,8-Tetrachlorodibenzofuran-C13
+2,3,7,8-Tetrachlorodibenzo-p-dioxin
+2,3,7,8,-Tetrachlorodibenzo-p-dioxin
+2,3,7,8-Tetrachlorodibenzo-p-dioxin-C13
+2,3,7,8-Tetrachlorodibenzo-p-dioxin-Cl37
+2,3,7,8-Tetrachlorodibenzo-p-dioxin, TEQ
+2,3,7,8-Tetrachlorodibenzo-p-dioxin, TTE
+2,3-Dichloroaniline
+2,3-Dichlorobiphenyl
+2,3'-Dichlorobiphenyl
+2,3-Dichloronaphthalene
+2,3-Dichlorophenol
+2,3-Dichloropropene
+2,4,4',5-Tetrachlorobiphenyl
+2,4,4',6-Tetrachlorobiphenyl
+2,4,4'-Trichlorobiphenyl
+2,4,4'-Trichlorobiphenyl-C13
+2,4,5,6-Tetrachloroisophthalamide
+2,4,5-T isooctyl ester
+2,4,5-Trichlorobiphenyl
+2,4',5-Trichlorobiphenyl
+2,4,5-Trichlorophenol
+2,4,5-Trichlorophenoxyacetic acid-d4
+2,4,5-Trichlorophenoxypropanoic acid
+2,4,6-Trichloroanisole
+2,4,6-Trichlorobiphenyl
+2,4',6-Trichlorobiphenyl
+2,4,6-Trichlorophenol
+2,4,6-trichloro-p-terphenyl
+2,4-D-13C6
+2,4-Dichlorobiphenyl
+2,4'-Dichlorobiphenyl
+2,4-Dichlorophenol
+2,4-Dichlorophenol-d3
+2,4-Dichlorophenoxy-3,5,6-d3-acetic-d2 acid
+2,4-Dichlorophenylacetic acid
+2-(4-Octylphenoxy)ethanol
+2,5-Dichloroaniline
+2,5-Dichlorobiphenyl
+2,5-Dichlorophenol
+2,5-dimethyl-Undecane
+2,6,10-trimethyldodecane
+2,6,11-trimethyl-Dodecane
+2,6-Dichloro-4-methylphenol
+2,6-Dichlorobenzamide
+2,6-Dichlorobiphenyl
+2,6-Dichlorophenol
+2,6-Dichlorotoluene
+2,6-dimethyloct-7-en-2-ol
+2,6-Di-tert-butyl-p-cresol
+2,7,8-trimethyl-2-(4,8,12-trimethyltridecyl)chroma
+27-Nor-25-ketocholesterol
+2-Acetylaminofluorene
+2-Amino-5-Methylbenzoic Acid
+2-Bromo-1-chloropropane
+2-Chloro-2',6'-diethylacetanilide
+2-Chloro-4,6-diamino-s-triazine
+2-Chloro-4-isopropylamino-6-amino-s-triazine
+2-Chloro-6-ethylamino-4-amino-s-triazine
+2-Chlorobiphenyl
+2-Chloroethyl vinyl ether
+2-Chloro-N-(2-ethyl-6-methylphenyl)acetamide
+2-Chloronaphthalene
+2-Chlorophenol-d4
+2-Choro-6-ethylamino-4-amino-s-triazine
+2-(Dimethylamino)-N-hydroxy-2-oxoethanimidothioic acid methyl ester
+2-Ethylhexanoic acid
+2H,2H,3H,3H-Perfluorooctanoate
+2H,2H,3H,3H-Perfluorooctanoic acid
+2-Mercaptobenzothiazole
+2-Methyl-2-cyclopenten-1-one
+2-Methylanthracene
+2-Methyldecane
+2-Methyleicosane
+2-methyloctacosane
+2-(Methylsulfonyl)-4-(trifluoromethyl)benzoic acid (diketonitrile-isoxaflutole benzoic acid analog)
+2-Methyltetradecane
+2-Naphthacenecarboxamide, 4-(dimethylamino)-1,4,4a,5,12,12a-hexahydro-3,10,11,12a-tetrahydroxy-6-methyl-1,12-dioxo-, hydrochloride (1:1), (4R,4aS,12aS)-
+2-(N-Ethyl-perfluorooctanesulfonamido)acetate
+2-(N-methylperfluoro-1-octanesulfonamido)-ethanol
+2-(N-Methylperfluorooctanesulfonamido)acetate
+2-Octanone
+2-Octenoic acid, 3,4,4,5,5,6,6,7,7,8,8,8-dodecafluoro-
+2-Phenyldecane
+2-Phenyldodecane
+2-Phenyltetradecane
+2-Phenyltridecane
+2-Phenylundecane
+2-Propanone, 1-cyclohexyl-
+2-(p-tert-Butylphenoxy)cyclohexanol
+2-Pyrrolidinone, 1-cyclohexyl-
+3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-Heneicosafluoro-1-dodecanesulfonic acid, sodium salt (1:1)
+3,3',4,4',5,5'-Hexachlorobiphenyl
+3,3',4,4',5-Pentachlorobiphenyl
+3,3',4,4'-Tetrachlorobiphenyl
+3,3',4,5,5'-Pentachlorobiphenyl
+3,3',4,5-Tetrachlorobiphenyl
+3,3',4,5'-Tetrachlorobiphenyl
+3,3',4-Trichlorobiphenyl
+3,3',5,5'-Tetrachlorobiphenyl
+3,3',5-Trichlorobiphenyl
+3,3'-Dichlorobenzidine
+3,3'-Dichlorobiphenyl
+3:3 Fluorotelomer carboxylate, ion(1-)
+3:3 Fluorotelomer carboxylic acid
+3,4,4',5-Tetrachlorobiphenyl
+3,4,4'-Trichlorobiphenyl
+3,4,5-Trichlorobiphenyl
+3,4',5-Trichlorobiphenyl
+3,4,5-Trichloroguaiacol
+3,4,6-Trichloroguaiacol
+3,4-Dichloroaniline
+3,4-Dichlorobiphenyl
+3,4'-Dichlorobiphenyl
+3,4-Dichloroguaiacol
+3,4-Dichlorophenol
+3,4-Dichlorophenyl isocyanate
+3,4-Dichlorophenylurea
+3,4-Dimethylbenzoic acid
+3,5-Dichloroaniline
+3,5-Dichlorobenzoic acid
+3,5-Dichlorobiphenyl
+3,5-Dichlorophenol
+37Cl4-2,3,7,8-TCDD
+3-Chlorobicyclo[3.2.1]oct-2-ene
+3-Chlorobiphenyl
+3-Chloro-perfluorotridecanoic acid
+3-Hydroxycarbofuran
+3-Ketocarbofuran
+3-Methylcholanthrene
+3-Methyl decane
+3-Perfluoroheptyl propanoic acid
+3-Perfluoroheptylpropanoic acid (7:3 FTCA)
+3-Perfluoropentylpropanoic acid (5:3 FTCA)
+3-Phenlydecane
+3-Phenoxybenzoic acid
+3-Phenoxybenzoic acid-13C6
+3-Phenyldecane
+3-Phenyltetradecane
+3-Phenyltridecane
+3-Phenylundecane
+4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Pentadecafluorodec-2-enoic acid
+4,4'-DDE-13C12
+4,4'-Dibromo-2,2',3,3',5,5',6,6'-octafluorobiphenyl
+4,4'-Dichlorobiphenyl
+4,4'-Methylenebis(2-chloroaniline)
+4,5,6-Trichloroguaiacol
+4,5-Dichloro-2-nitroaniline
+4,6-Dichloroguaiacol
+4,6-Dichloro-o-cresol
+4,6-Dimethyldodecane
+4,6-Dinitro-o-cresol
+4,8-Dioxa-3H-perfluorononanoic acid
+4-Bromo-3,5-dimethylphenyl N-Methylcarbamate
+4-Chloro-2-methylphenol
+4-Chloro-3,5-dimethylphenol
+4-Chloro-3-nitrobenzotrifluoride
+4-Chloroaniline-d4
+4-Chlorobenzyl methyl sulfoxide
+4-Chlorobiphenyl
+4-Chlorophenyl ether
+4-Epianhydrochlortetracycline
+4-Epianhydrochlortetracycline (EACTC)
+4-Epianhydrotetracycline
+4-Epianhydrotetracycline hydrochloride
+4-Epichlortetracycline
+4-epi-Oxytetracycline
+4-Epioxytetracycline
+4-Epitetracycline-D6
+4-epitetracycline (ETC)
+4-Ethyloctane
+4H-Cyclopenta[def]phenanthrene
+4-Hydroxychlorothalonil
+4-Methylchrysene
+4-MUB-a-D-galactoside
+4-MUB-a-D-glucoside
+4-MUB-b-D-galactoside
+4-MUB-b-D-glucoside
+4-MUB-N-acetyl-b-glucosaminide
+4-Phenyldecane
+4-Phenyldodecane
+4-Phenyltetradecane
+4-Phenyltridecane
+4-Phenylundecane
+4-tert-Octylphenol pentaethoxylate
+4-tert-Octylphenol tetraethoxylate
+4-tert-Octylphenol triethoxylate
+5,9-Dimethylchrysene
+5-Hydroxydicamba
+5-Hydroxyimidacloprid
+5-Methylchrysene
+5-Methylchrysene/6-Methylchrysene
+5-Nitroacenaphthene
+5-Phenyldecane
+5-Phenyldodecane
+5-Phenyltetradecane
+5-Phenyltridecane
+5-Phenylundecane
+6:2 Fluorotelomer sulfonate acid
+6:2 Fluorotelomer sulfonate***retired***use 6:2 Fluorotelomer sulfonate acid
+6-Acetyl-1,1,2,4,4,7-hexamethyltetralin
+6-Acetylmorphine
+6-Acetylmorphine-d6
+6-Methylchrysene
+6-Methyltridecane
+6-Phenyldodecane
+6-Phenyltetradecane
+6-Phenylundecane
+7,12-Dimethylbenz[a]anthracene
+7:3 perfluorodecanoate
+7H-Dibenzo(b,g)carbazole, 7-methyl-
+7-Phenyltetradecane
+7-Phenyltetradecane + 6-phenyltridecane mix
+8H-Perfluorononanesulfonic acid
+9,10-Dichlorostearic Acid
+9,10-Dimethylanthracene
+9-Chlorohexadecafluoro-3-oxanonane-1-sulfonate
+9-Chlorohexadecafluoro-3-oxanonane-1-sulfonic acid
+9-Chlorohexadecafluoro-3-oxanone-1-sulfonic acid
+9-Chlorohexadecafluoro-3-oxanonnane-1-sulfonate
+9-ethyl-9-borabicyclo[3.3.1]nonane
+9-Hexadecenoic acid
+9-Methylanthracene
+9-Methylnonadecane
+9-n-Dodecyl[tetradecahydroanthracene]
+Abacavir
+Abamectin
+Abietic acid
+Ablabesmyia mallochi
+AB-PINACA 4-hydroxypentyl
+Abrupt lower boundary present (Y/N) (choice list)
+Absorbance at 280 nanometers
+Absorbance at 280 nm
+Absorbance at 370 nanometers
+Absorbance at 412 nm
+Absorbance at 440 nm
+Absorption coefficient at 440 nm
+Absorption spectral slope (Sag)
+Abundance
+Acanthamoeba***retired***use Acanthamoeba (Protozoa)
+Acebutolol
+Acenaphthene
+Acenaphthene-d10
+Acenaphthylene
+Acenaphthylene-d8
+Acephate
+Acesulfame
+Acesulfame K
+Acetaldehyde
+Acetaldol
+Acetamide, 2-chloro-N-(2,6-diethylphenyl)-
+Acetamide, 2-(diethylamino)-N-(2,6-dimethylphenyl)-
+Acetaminophen
+Acetaminophen-13C2-15N
+Acetaminophen-d3
+Acetaminophen-d4
+Acetamiprid
+Acetate ion
+Acetic acid
+Acetic acid, 2-ethylhexyl ester
+Acetochlor
+Acetochlor-d11
+Acetochlor ESA
+Acetochlor OA
+Acetochlor oxanilic acid
+Acetochlor sulfinylacetic acid
+Acetochlor sulfonic acid
+Acetochlor sulfynilacetic acid
+Acetone
+Acetonitrile
+Acetophenone
+Acetylene
+Acetyl norfentanyl
+Acibenzolar-S-methyl
+Acid - Base Potential
+Acid Generation Potential
+Acidity, (H+)
+Acidity, hydrogen ion (H+)
+Acidity, hydrogen ion (H+) as CaCO3
+Acidity, mineral methyl orange (as CaCO3)
+Acidity, total, phenolphthalein (as CaCO3)
+Acid Neutralization Potential Acidity (ANPA)
+Acid Neutralization Potential as CaCO3
+Acid volatile sulfide/pyritic sulfide
+Acid Volatile Sulfides
+Acifluorfen
+Acifluorfen, sodium salt
+Acinetobacter
+Acridine
+Acrolein
+Acrylamide
+Acrylonitrile
+Actinium-228
+Actinolite Asbestos
+Actinomycetes
+Actinomycetes-specific geosmin geoA gene
+Actinomycetes-specific methyl-isoborneol (MIB) mic gene
+Active channel height
+Active channel width
+Activities - Algal bloom (Y/N) (choice list)
+Activities - Algal Mats (choice list)
+Activities - Algal mats (Y/N) (choice list)
+Activities - Algal scum (Y/N) (choice list)
+Activities - Angling Pressure (choice list)
+Activities - Bridge/Culverts (choice list)
+Activities - Channelization (choice list)
+Activities - Chem. Treatment (choice list)
+Activities - Commercial (choice list)
+Activities - Construction (choice list)
+Activities - Cropland (choice list)
+Activities - Dams (choice list)
+Activities - Dredging (choice list)
+Activities - Dumping (choice list)
+Activities - Evidence of Fire (choice list)
+Activities - Feedlot (choice list)
+Activities - Fish Stocking (choice list)
+Activities - Hiking Trails (choice list)
+Activities - Industrial Plants (choice list)
+Activities - Irrigation Equipment (choice list)
+Activities - Liming (choice list)
+Activities - Livestock Use (choice list)
+Activities - Logging (choice list)
+Activities - Maintained Lawns (choice list)
+Activities - Mines/Quarries (choice list)
+Activities - Odors (choice list)
+Activities - Oil/Gas Wells (choice list)
+Activities - Orchards (choice list)
+Activities - Parks, Campgrounds (choice list)
+Activities - Pasture (choice list)
+Activities - Pipes, Drains (choice list)
+Activities - Poultry (choice list)
+Activities - Power Plants (choice list)
+Activities - Primitive Parks, Camping (choice list)
+Activities - Residences (choice list)
+Activities - Roads (choice list)
+Activities - Sewage Treatment (choice list)
+Activities - Surface Films (choice list)
+Activities - Trash/Litter (choice list)
+Activities - Trash/Litter (Y/N) (choice list)
+Activities - Water Level Fluctuations (choice list)
+Activities - Water Withdrawal (choice list)
+Actual Number of Individuals Measured
+Acyclovir
+a-D-galactosidase (corrected for carbon content)
+a-D-glucosidase (corrected for carbon content)
+Adjusted gross alpha activity
+Adsorbable organic fluorine (AOF)
+Aerobic endospores
+Age, Scales (Fish)
+Alachlor
+Alachlor-d13
+Alachlor ESA
+Alachlor OA
+Alachlor oxanilic acid
+Alachlor sulfinylacetic acid
+Aldicarb
+Aldicarb sulfone
+Aldicarb sulfoxide
+Aldrin + dieldrin mix, unspecified
+Algae, blue-green (phylum cyanophyta) density
+Algae, blue-green (phylum cyanophyta) percent
+Algae, golden-brown (phylum chrysophyta) density
+Algae, green (phylum chlorophyta) density
+Algae-Phycocyanin
+Algae, substrate rock/bank cover (choice list)
+Algal Bloom Severity (choice list)
+Algal growth potential
+Aliphatics fraction
+Alisotrichia
+Alkalinity, bicarbonate
+Alkalinity, Bicarbonate as CaCO3
+Alkalinity, carbonate
+Alkalinity, Carbonate as CaCO3
+Alkalinity, Hydroxide as CaCO3
+Alkalinity, Phenolphthalein (total hydroxide+1/2 carbonate)
+Alkanes, Plant Wax
+AllBac DNA marker
+Allophycocyanin
+Allyl chloride
+Allyl-sec-butyl-barbituric acid
+.alpha.-1,2,3,4,5,6-Hexachlorocyclohexane-D6 or alpha-HCH D6
+.alpha.-Amino-2,3-dihydro-5-methyl-3-oxo-4-isoxazolepropanoic acid
+.alpha.-Apo-oxytetracycline
+.alpha.-Chlordene
+.alpha.-Cypermethrin
+alpha-HCH (aLindane)***retired***use .alpha.-Hexachlorocyclohexane
+alpha-HCH-d6
+.alpha.-Hexachlorocyclohexane
+Alpha particle
+Aluminum, Organic + Inorganic Monomeric (reactive aluminum)
+Aluminum, Organic Monomeric (reactive aluminum)
+Americium-241
+Aminocarb
+Aminocyclopyrachlor
+Aminomethanesulfonic acid
+Aminomethylphosphonic acid
+Aminomethylphosphonic Acid
+Amiocentrus
+Ammonium bis(3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluorodecyl) phosphate
+Ammonium perchlorate
+Amobam oxidation products
+Amoxicillin
+Amoxicillin-d4
+Amoxicillin trihydrate
+AMPA-C13N15
+Amphibian presence (choice list)
+Ampicillin
+Amsacrine
+Anatoxin-a gene anaC
+Androsterone glucuronide
+Anhydrochlortetracycline
+Anhydroerthromycin
+Anhydrotetracycline
+Anhydrotetracycline (ATC)
+Anion/cation ratio
+Anion deficit
+Anisocentropus
+Anisocentropus pyraloides
+Annulus Radius, Scales (Fish)
+Anostraca
+Anthracene
+Anthracene-d10
+Anthropogenic stream alteration (choice list)
+anti-Dechlorane Plus
+Antocha
+Antocha saxicola
+Apatite inorganic phosphorus
+Appealing (choice list)
+Apple snail presence (choice list)
+Apsectrotanypus
+Aquatic Macrophytes - Emergent
+Aquatic Macrophytes - Floating
+Aquatic Plant Cover, substrate rock/bank cover (choice list)
+Aquatic Vegetation, Density
+Aquatic Vegetation Jabs
+Aquatic Vegetation, Type
+Aquifer Rock Type (choice list)
+Archanara
+Archips
+Arctopsyche
+Area scanned
+Aroclor 1016
+Aroclor 1016 mixt. with Aroclor 1221
+Aroclor 1016 mixt. with Aroclor 1242
+Aroclor 1221
+Aroclor 1232
+Aroclor 1242
+Aroclor 1242 mixt. with Aroclor 1248
+Aroclor 1242 mixt. with Aroclor 1248 and Aroclor 1254
+Aroclor 1242 mixt. with Aroclor 1254
+Aroclor 1242 mixt. with Aroclor 1254 and Aroclor 1260
+Aroclor 1242 mixt. with Aroclor 1260
+Aroclor 1248
+Aroclor 1248 mixt. with Aroclor 1254 and Aroclor 1260
+Aroclor 1248 mixt. with Aroclor 1260
+Aroclor 1252
+Aroclor 1254
+Aroclor 1254 mixt. with Aroclor 1260
+Aroclor 1260
+Aroclor 1262
+Aroclor 1268
+Aroclor 5460
+Aroclor (unspecified)
+Aromatics fraction
+Arsenic
+Arsenic-75
+Arsenic, dimethyl
+Arsenic(III) trioxide
+Arsenic, Inorganic
+Arsenic ion (3+)
+Arsenic ion (5+)
+Arsenic, monomethyl
+ASB + Cation
+Aspect
+Asplanchna
+Astacidae
+Atmospheric deposition, bulk
+Atmospheric deposition, dry fall
+Atmospheric deposition, wet fall
+Atrichopogon
+Atterberg Classification
+Azathioprine-13C4
+Azithromycin
+Azithromycin-d3
+BacCan DNA marker
+BacCow DNA marker
+Back Water (Y/N) (choice list)
+BacR DNA marker
+BacR DNA marker (purified)
+Bacteria, iron reducing
+Bacteria, iron+sulfur fixers
+Bacteria mixture, unspecified
+Bacteria mix, unspecified
+Bacteria, nitrifiers
+Bacteria, slime-forming
+Bacteria, sulfate reducing
+Bacteria, Sulfate reducing
+Bacteroidales species
+Bacteroides - avian
+Bacteroides - canine
+Bank class (choice list)
+Bank conditions - A (choice list)
+Bank conditions - B (choice list)
+Bank erosion stability (choice list)
+Bankful Angle (choice list)
+Bankfull cross-sectional area
+Bankfull discharge
+Bankfull wetted perimeter
+Bankfull width
+Bankfull width-to-depth ratio
+Bank Instability Erosion Class (choice list)
+Bank Undercut
+Bank vegetative stability (choice list)
+Barometric pressure
+Bar Width
+Base flow discharge
+Batrachochytrium dendrobatidis (Chytrid fungus)
+Batracobdella
+BDE-126-13C12
+BDE-77-13C12
+b-D-galactosidase (corrected for carbon content)
+b-D-glucosidase (corrected for carbon content)
+b-D-xylosidase (corrected for carbon content)
+Beauvericin
+Beaver Activity Disturbance (choice list)
+Beaver (choice list)
+Beaver Flow Modification (choice list)
+Beck Biotic Index
+Bedload sediment particle size
+Bedrock
+Bed sediment particle size
+Bendiocarb
+Bendiocarb phenol
+Benoxacor
+Bentazon-13C10-15N
+Benthic invertebrate density
+Benz[a]anthracene
+Benzene,1,1'-(chloroethenylidene)bis(4-chloro-)
+Benzene, 1,2-dichloro-4-isocyanato-
+Benzene, 1,2(or 1,4)-dichloro-
+Benzene, 1-chloro-4-(methylsulfonyl)-
+Benzene, (1-ethyldecyl)-
+Benzene, 4-chloro-1-methyl-2-nitro-
+Benzeneacetic acid, .alpha.-methyl-4-(2-methylpropyl)-
+Benzene, C6-12-alkyl derivs.
+Benzene Hexachloride, Alpha (BHC)***retired***use .alpha.-Hexachlorocyclohexane
+Benzene Hexachloride, Beta (BHC)***retired***use .beta.-Hexachlorocyclohexane
+Benzene Hexachloride, Delta (BHC)***retired***use .delta.-Hexachlorocyclohexane
+Benzenepropanenitrile, .alpha.-(cyclopropylcarbonyl)- 2-(methylsulfonyl)-.beta.- oxo-4-(trifluoromethyl)-
+Benzenepropanenitrile, .alpha.-(cyclopropylcarbonyl)-2-(methylsulfonyl)-.beta.-oxo-4-(trifluoromethyl)-
+Benzo(a)anthracene-D12
+Benzo[b]chrysene
+Benzobicyclon
+Benzo[c]cinnoline
+Benzo[cd]pyrenone
+Benzo[c]fluorene
+Benzo[c]phenanthrene
+Benzo[c]phenanthrene[1,4]quinone
+Benzoic acid
+Benzothiazole-2-sulfonic acid (BTSA)
+Benzoylecgonine
+Benzoylecgonine-D3
+Benzoylecgonine-d8
+Benzoylecgonine hydrate
+Benzyl alcohol
+Benzyl chloride
+Benzyl cinnamate
+Benzyldimethyldecylammonium chloride
+Benzyldimethyldodecyl ammonium
+Benzyldimethyldodecylammonium chloride
+Benzyldimethylhexadecyl ammonium
+Benzyldimethylhexadecylammonium chloride
+Benzyldimethyloctylammonium chloride
+Benzyldimethylstearylammonium chloride
+Benzyldimethyltetradecyl ammonium
+Benzyldimethyltetradecylammonium chloride
+Benzyl salicylate
+.beta.-Apo-oxytetracycline
+Beta Cypermethrin
+.beta.-Heptachlor epoxide
+.beta.-Hexachlorocyclohexane
+Beta particle
+BHC, .beta.-BHC & .gamma.-BHC mix, unspecified
+Bibiocephala
+Bicarbonate
+Bicyclo[4.2.0]octa-1,3,5-triene
+Bicyclopyrone
+Bicyclopyrone SYN503870
+Big trees (choice list)
+Biochemical oxygen demand, non-standard conditions
+Biochemical oxygen demand, standard conditions
+Biogenic Silica
+Biologically reactive iron
+Bioluminescent yeast estrogen screen (BLYES)
+Biomass, benthic
+Biomass/chlorophyll ratio
+Biomass, drift macroinvertebrates
+Biomass, species 25-30 mm size class
+Biomass, species 30-35 mm size class
+Biomass, species 35-40 mm size class
+Biomass, species 40-45 mm size class
+Biomass, species 45-50 mm size class
+Bis(2-chloro-1-methylethyl) ether
+Bis(2-chloroethoxy)methane
+Bis(2-chloroethyl) ether
+Bis(2-chloroethyl)ether-d8
+Bis(2-chloroisopropyl) ether
+Bis(chloromethyl) ether
+Bisdemethoxycurcumin (BDMC)
+Bis(hexachlorocyclopentadieno)cyclooctane
+Bis(hexachlorocyclopentadieno) cyclooctane
+Bispyribac sodium
+b-N-acetylglucosaminidase (corrected for carbon content)
+BoBac DNA marker
+BOD, filtered, 5 day, 20 deg C
+BOD, removal, carbonaceous
+Boric acid esters mixture, unspecified
+Boscalid
+Boscalid metabolite M510F01
+Bottom substrate, description
+Bovine-associated M3 bacteria
+Bovine coronavirus
+Brachycentrus
+Brachydeutera
+Branched p-nonylphenol
+Branchiobdellidae
+Branchiura
+Braun-Blanquet Abundance (choice list)
+Brillouin Taxonomic Diversity Index
+Bromacil
+Bromoacetic acid
+Bromoacetonitrile
+Bromochloroacetic acid
+Bromochloroacetonitrile
+Bromochloroiodomethane
+Bromochloromethane
+Bromochloronitromethane
+Bromoconazole
+Bromodichloroacetonitrile
+Bromodichloronitromethane
+Bromodichloropropane
+Bromoxynil-13C6
+Bromoxynil octanoate
+Bromuconazole
+Brush Cover (%)
+Bryophaenocladius
+Bulan mixt. with 2-nitro-1,1-bis(p-chlorophenyl)propane
+Buprenorphine hydrochloride
+Butachlor
+Butachlor ESA
+Butyltin trichloride
+Butyric acid
+C10 alcohol ethoxylate
+C10-C12 Aliphatics
+C10-C12 Aromatics
+C11-C22 Aromatics
+C11-C22 Aromatics, Unadjusted
+C12-C13 Aromatics
+C12-C16 Aliphatics
+C12-C16 Aromatics
+C12 Hydrocarbons
+C-13 Labeled Isomer/Congener 156+157 mixture
+C-13 Labeled Total Octahlorodibenzofuran
+C-13 Labeled Total Octahlorodibenzo-p-dioxin
+C16-C21 Aliphatics
+C16-C21 Aromatics
+C19-C36 Aliphatics
+C1-Acenaphthenes
+C1-Benzenes, methyl
+C1-Benzo[a]anthracenes/chrysenes
+C1-Benzofluoranthenes/benzopyrenes
+C1-Benzopyrenes/perylenes
+C1-Biphenyls
+C1-C3 Fluorenes
+C1-C4 Chrysenes
+C1-C4 Fluoranthenes
+C1-C4 Phenanthrenes
+C1-Chrysenes
+C1-Decalins
+C1-Dibenzo[a,h]anthracenes
+C1-Dibenzothiophenes
+C1-Fluoranthenes/pyrenes
+C1-Fluorenes***retired***use Methylfluorene
+C1-MW 228 PAH
+C1-Naphthobenzothiophenes
+C1-Phenanthrenes/anthracenes
+C20-TAS
+C21-C34 Aliphatics
+C21-C34 Aromatics
+C21-TAS
+C23-C32 Hydrocarbons
+C26(20R)-TAS
+C26(20S)-TAS
+C27(20R)-TAS
+C28(20R)-TAS
+C28(20S)-TAS
+C28 Hydrocarbons
+C29-Hopane
+C2-Benzenes, ethyl
+C2-Benzo[a]anthracenes/chrysenes
+C2-Benzofluoranthenes/benzopyrenes
+C2-Benzopyrenes/perylenes
+C2-Benzothiophenes
+C2-Biphenyls
+C2-Chrysenes
+C2-Decalins
+C2-Dibenzo[a,h]anthracenes
+C2-Dibenzothiophenes
+C2-Fluoranthenes/pyrenes
+C2-Fluorenes
+C2-Naphthalenes
+C2-Naphthobenzothiophenes
+C2-Phenanthrenes/anthracenes
+C30-Hopane
+C35 Hydrocarbons
+C3-Benzenes, propyl
+C3-Benzo[a]anthracenes/chrysenes
+C3-Benzopyrenes/perylenes
+C3-Benzothiophenes
+C3-Chrysenes
+C3-Decalins
+C3-Dibenzo(a,h)anthracenes
+C3-Dibenzothiophenes
+C3-Fluoranthenes/pyrenes
+C3-Fluorenes
+C3-Naphthalenes
+C3-Naphthobenzothiophenes
+C3-Phenanthrenes/anthracenes
+C4-Benzenes, butyl
+C4-Benzo[a]anthracenes/chrysenes
+C4-Benzopyrenes/perylenes
+C4-Benzothiophenes
+C4-C6 Aliphatics
+C4-Chrysenes
+C4-Decalins
+C4-Dibenzothiophenes
+C4-Fluoranthenes/pyrenes
+C4-Naphthalenes
+C4-Naphthobenzothiophenes
+C4-Phenanthrenes/anthracenes
+C5-Benzenes, pentyl
+C5-Benzo[a]anthracenes/chrysenes
+C5-Benzopyrenes/perylenes
+C5-C6 Aliphatics
+C5-C8 Aliphatic Hydrocarbons
+C5-C8 Aliphatic Hydrocarbons, Unadjusted
+C5-C8 Aliphatics
+C5-Fluoranthenes/pyrenes
+C5-Naphthalenes
+C5-Phenanthrenes/anthracenes
+C6-C8 Aliphatics
+C8-Alkylphenol
+C8-Alkylphenols
+C8-C10 Aliphatics
+C8-C10 Aromatics
+C9-C10 Aromatic Hydrocarbons
+C9-C10 Aromatics
+C9-C12 Aliphatic Hydrocarbons
+C9-C12 Aliphatic Hydrocarbons, Unadjusted
+C9-C12 Aliphatics
+C9-C18 Aliphatics
+C9-C18 Aliphatics, Unadjusted
+Cacodylic acid
+Cadmium
+Caffeine
+Caffeine-13C
+Caffeine-d9
+Caffeine-trimethyl-13C3
+Calcareous red algae
+Calcium
+Calcium-45
+Calcium as CaCO3
+Calcium carbonate
+Calcium hydroxide
+Calcium oxide
+Callinectes
+Cambarellus
+Cambarus
+Camphene
+Camphor
+Camptocladius
+Campylobacter jejuni
+Cancridae
+Cannabidiol
+Cannabinol
+Canopy Cover
+Canopy Cover, Left Bank
+Canopy Cover, Right Bank
+Canopy Measure
+Canopy Measure Center Down
+Canopy Measure Center Upstream
+Canopy Measure Left Bank
+Canopy Measure Right Bank
+Caprolactam
+Captafol
+Captan
+Carbadox
+Carbamazepine
+Carbamazepine 10,11 epoxide
+Carbamazepine-13C,D2
+Carbamazepine-d10
+Carbaryl
+Carbaryl C13
+Carbaryl-d7
+Carbazole
+Carbendazim
+Carbendazim-d4
+Carbofuran
+Carbofuran-D3
+Carbon
+Carbon-13/Carbon-12 ratio
+Carbon-14
+Carbonaceous biochemical oxygen demand, non-standard conditions
+Carbonaceous biochemical oxygen demand, standard conditions
+Carbonate
+Carbonate Carbon
+Carbon black
+Carbon Delta 13
+Carbon dioxide
+Carbon Dioxide (CO2)/Nitrogen (N2) Gas Ratio
+Carbon Dioxide, fixed CO2
+Carbon Dioxide, free CO2
+Carbon Dioxide Fugacity
+Carbon disulfide
+Carbon fraction, particulate organic material
+Carbon, isotope of mass 13
+Carbon monoxide
+Carbon/Nitrogen molar ratio
+Carbon Preference Index (CPI), Odd/Even Carbon Alkane Ratio
+Carbon tetrachloride
+Carbophenothion
+Carbophenothion-methyl
+Carboxin
+Carboxy molinate
+Carcinogenic polycyclic aromatic hydrocarbons
+Cardiocladius
+Carfentanil
+Carfentrazone-ethyl
+Carisoprodol
+Carotenoids
+Catchment basin area
+Catechol
+Cation exchange capacity
+Cations-Anions
+CEAT
+Cefotaxime
+Ceftiofur
+Celecoxib
+Celestolide
+Cell Volume
+Centrifuge Moisture Equivalent
+Ceraclea
+Ceratopogonidae
+Ceriodaphnia
+Cerium
+Cerium-141
+Cerium-144
+Cernotina
+Cesium
+Cesium-134
+Cesium-136
+Cesium-137
+Cetirizine
+CFC-11
+CFC-113
+CFC-113a
+CFC-114
+CFC-12
+Chaetocladius
+Chamber area
+Channel Alteration
+Channel alteration (text)
+Channel Constraining Feature (choice list)
+Channel Constraint - Can See Over Bank
+Channel Constraint (choice list)
+Channel depositional character (choice list)
+Channel Development
+Channel Flow Status
+Channel form (choice list)
+Channel Habitat Code
+Channelization Type
+Channel Length in Contact with Constraining Feature
+Channel Pattern (choice list)
+Channel Sinuosity
+Channel Stability
+Channel Substrate Characterization
+Channel type (choice list)
+Channel type (text)
+Channel vegetative cover
+Chaoboridae
+Chaoborus
+Chelifera
+Chemical oxygen demand
+Chemical oxygen demand, (high level)
+Chemical oxygen demand, (low level)
+Cheumatopsyche
+Chimarra
+Chimera obscura COI gene
+Chirald
+Chironomidae
+Chironomus
+Chloral
+Chloral hydrate
+Chloramben
+Chloramben-methyl
+Chloramben methyl ester
+Chloramphenicol
+Chlorantraniliprole
+Chlorate
+Chlorbenside
+Chlordane
+Chlordane, technical
+Chlordane, technical, and/or chlordane metabolites
+Chlordecone
+Chlordene
+Chlordiazepoxide
+Chlordimeform
+Chlorethoxyfos
+Chlorfenapyr
+Chlorfenson
+Chlorfenvinphos
+Chloride
+Chlorimuron-ethyl
+Chlorinated dioxins and furans -- 2,3,7,8 congeners only
+Chlorinated naphthalenes
+Chlorine
+Chlorine-36
+Chlorine dioxide
+Chlorine dose
+Chlorine, Total Residual
+Chlorite
+Chloroacetic acid
+Chloroacetonitrile
+Chloroaniline
+Chlorobenzene
+Chlorobenzene-d5
+Chlorobenzilate
+Chlorodibromomethane
+Chlorodiiodomethane
+Chloroethane
+Chloroethane-d5
+Chloroform
+Chloromethane
+Chloromethyl methyl ether
+Chloronaphthalene
+Chloroneb
+Chlorophenol
+Chlorophyll
+Chlorophyll a
+Chlorophyll A
+Chlorophyll a, collected/analyzed (YES/NO) (choice list)
+Chlorophyll a, corrected for pheophytin
+Chlorophyll a filter amount
+Chlorophyll a, free of pheophytin
+Chlorophyll a, non-photochemical
+Chlorophyll a - Periphyton (attached)
+Chlorophyll a - Phytoplankton (suspended)
+Chlorophyll a (probe)
+Chlorophyll a (probe) concentration, Cryptophyta (cryptophytes)
+Chlorophyll a (probe) concentration, Cyanobacteria (bluegreen)
+Chlorophyll a (probe) concentration, Xanthophyte (yellow algae)
+Chlorophyll a (probe relative fluorescence)
+Chlorophyll a, uncorrected for pheophytin
+Chlorophyll b
+Chlorophyll c
+Chlorophyll/Pheophytin ratio
+Chloropicrin
+Chloroprene
+Chloropropylate
+Chlorosulfonamide acid
+Chlorothalonil
+Chlorotoluene
+Chlorotrifluoroethylene
+Chloroxuron
+Chlorpheniramine
+Chlorpropham
+Chlorpyrifos
+Chlorpyrifos-d10
+Chlorpyrifos-methyl
+Chlorpyrifos O.A.
+Chlorsulfuron
+Chlortetracycline
+Chlorthal
+Chlorthal-dimethyl
+Chlorthal monoacid and diacid degradates
+Chlorthal-Monomethyl
+Cholest-5-en-3-one
+Cholestane
+Cholesterol
+Cholesterol-d7
+Chromium
+Chromium-51
+Chromium-52
+Chromium-53
+Chromium(III)
+Chromium(VI)
+Chrysene
+Chrysene-d12
+Chrysene + Triphenylene
+Chrysops
+Chrysotile asbestos
+Chydoridae
+CIAT
+Cimetidine
+Cimetidine-d3
+Cinerin I
+Cinerin II
+Cinnamaldehyde
+Ciprofloxacin
+Ciprofloxacin-13C3-15N
+Circulus Count (Fish)
+cis-1,2-Dichloroethylene
+cis-1,2-Dimethylcyclopropane
+cis-1,3-Dichloropropene
+cis-1,4-Dichloro-2-butene
+Cis-2-Butene
+cis-2-Phenyl-2-butene
+cis-Androsterone-2,2,3,4,4-d5
+cis-Chlordane
+cis-Cyhalothric acid
+cis-Nonachlor
+(-)-cis-Permethrin
+(+)-cis-Permethrin
+cis-Permethrin-13C6
+cis-Propiconazole
+Citalopram
+Citalopram-d6
+Citizens Qualitative Habitat Evaluation Index
+Citrobacter
+Cladopelma
+Cladophora, visual observation
+Cladotanytarsus
+Clarithromycin
+CL DNA marker
+Clenbuterol
+Clethodim
+Clethodim sulfone
+Clethodim sulfoxide
+Clinafloxacin
+Clindamycin
+Clinocera
+Clinotanypus
+Clobazam
+Clodinafop-propargyl
+Clofibric acid
+Clomazone
+Clonazepam
+Clonidine
+Clonidine-d4
+Clopidogrel
+Clopidogrel carboxylic acid
+Clopyralid
+Cloransulam-methyl
+Clostoeca
+Clostridium perfringens
+Clothianidin
+Clothianidin-d3
+Clothianidin-D3-Neg
+Clotrimazole
+Clotrimazole-d5
+Cloud cover
+Cloud cover (choice list)
+Cloud type (choice list)
+Cloxacillin
+Cnephia
+Cnidaria
+Coal
+Coarse Jabs
+Cobalt
+Cobalt-57
+Cobalt-58
+Cobalt-59
+Cobalt-60
+Cobble 128 - 256 mm
+Cocaethylene
+Cocaethylene-D3
+Cocaine
+Cocaine-D3
+Codeine
+Codeine-D3
+Codeine-d6
+coefficient of conservatism
+Coelotanypus
+Coelotanypus scapularis
+Cohesion
+Colchicine
+Colchicine-d6
+Coliforms
+Coliform/Streptococcus ratio, fecal
+Coliphage
+Coliphage, Male Specific (F+) all Groups
+Coliphage, Male Specific (F+) Group IV
+Coliphage, Somatic
+Collothecidae
+Colobaea
+Colored dissolved organic matter (CDOM)
+Color, Forel-Ule scale (choice list)
+Composite flow volume, mean
+Composite flow volume, total
+Compression Index
+Concentrated sample volume
+Conchapelopia
+Condition class, based on thresholds
+Condition class, chemical (acid neutralizing capacity)
+Condition class, chemical (Conductivity/Salinity)
+Condition class (Dissolved oxygen (DO))
+Condition class, nutrient (Total Nitrogen)
+Condition class, nutrient (Total Phosphorus)
+Condition class, Riparian Disturbance
+Condition class, Riparian Vegetation
+Conditions Preventing Sampling
+Conductance
+Conductivity
+Consolidated-Undrained Triaxial Effective C
+Consolidated-Undrained Triaxial Effective friction angle
+Consolidated-Undrained Triaxial Total C
+Consolidated-Undrained Triaxial Total friction angle
+Constempellina
+Copper
+Coprostan-3-one
+Coprosterol
+Coral Bleached Cover
+Coral Diseased Cover
+Coral Percent Cover
+Coral Percent Live
+Cordylophora
+Coronene
+Corophium
+Corrosion & scaling control, Langelier Saturation Index
+Corrosion & scaling control, Ryznar Stability Index
+Corynoneura
+Cotinine
+Cotinine-d3
+Coumaphos
+Coumestrol
+Count
+Count, class
+Counted area
+Count, species 25-30 mm size class
+Count, species 30-35 mm size class
+Count, species 35-40 mm size class
+Count, species 40-45 mm size class
+Count, species 45-50 mm size class
+Cover, species (%)
+COWM2 DNA marker
+COWM2 DNA marker (purified)
+CPQ_056 DNA marker
+CPQ_064 DNA marker
+Crangonyx
+Crayfish presence (choice list)
+Creosote
+Cresol
+Cricotopus
+Cricotopus bicinctus
+Crocidolite Asbestos
+Cross Section
+Cross-section Depth
+Crotoxyphos
+Crude oil
+Cryptochironomus
+Cryptochironomus blarina
+Cryptochironomus fulvus
+Cryptosporidium
+Cryptosporidium parvum
+Cryptotendipes
+Ctenophora
+Culex
+Culicidae
+Culicoides
+Culoptila
+Cumene
+Cumulative Precipitation Since Last Measurement
+Current (choice list)
+Current direction
+Current Precipitation (choice list)
+Current speed
+Cyanazine
+Cyanazine acid
+Cyanazine amide
+Cyanazine-amide
+Cyanic acid
+Cyanide
+Cyanide, available
+Cyanides amenable to chlorination (HCN & CN)
+Cyanobacteria
+Cyanobacteria-specific geosmin geoA gene
+Cyanobacteria-specific methyl-isoborneol (MIB) mic gene
+Cyanobacteria, visual observation
+Cyantraniliprole
+Cyazofamid
+Cyclanilide
+Cyclaniliprole
+Cycloate
+Cyclododecane, 1,2,5,6,9,10-hexabromo-
+Cyclohexane
+Cyclohexanecarboxylic acid
+Cyclohexane, diethyl-
+Cyclohexanesulfonic acid, 1,2,2,3,3,4,5,5,6,6-decafluoro-4-(1,1,2,2,2-pentafluoroethyl)-
+Cyclohexanesulfonic acid, decafluoro(1,1,2,2,2-pentafluoroethyl)-
+Cyclohexanol
+Cyclohexanone
+Cyclohexene
+Cyclohexene, 4-methyl-1-(1-methylethyl)-
+Cyclohexyl isothiocyanate
+Cyclonite
+Cyclopenta[cd]pyrene
+Cyclopentane
+Cyclophosphamide
+Cyclophosphamide-d4
+Cyclopidae
+Cyclopoida
+Cyclopropanecarboxylic acid, 3-(2,2-dichloroethenyl)-2,2-dimethyl-, methyl ester, (1R,3R)-rel-
+Cyclopropane, ethyl-
+Cyclops
+Cyclotetramethylenetetranitramine
+Cyfluthrin
+Cyhalofop butyl
+Cyhalothrin
+Cyhalothrins
+Cylindrospermopsin
+Cylindrospermopsin gene cyrA
+Cylindrospermopsins
+Cymene
+Cymoxanil
+Cypermethrin***retired***use Beta Cypermethrin
+Cyprazine
+Cyproconazole
+Cyprodinil
+Cyprosulfamide
+Cyrnellus
+Cyrnellus fraternus
+Cyromazine
+Cysteic acid
+D2-Virginiamycin M1
+D3-Carbadox
+D3-Cefotaxime
+D3-Clarithromycin
+D3-Lincomycin
+D3-Ofloxacin
+d50-Tetracosane
+D5-Enrofloxacin
+d5-Fluticasone propionate
+D5-Miconazole
+D5-Norfloxacin
+D5-Oxacillin
+D5-Oxolinic Acid
+D5-Penicillin G
+D5-Penicillin V
+D7-Roxithromycin
+D8-Sarafloxacin
+D9 (+/-)11-nor-9-carboxy-delta-THC
+Dacthal Acid Metabolites
+Dacthal metabolites (tetrachloroterephthalic acid and monomethyl tetrachloroterephthalic acid)
+Daunomycin
+Daunorubicin-13C-d3
+Days since 0.25-0.5 inch precipitation event
+Days since 0.5-1.0 inch precipitation event
+Days since greater than 1.0 inch precipitation event
+DCPA mono-acid degradate
+Dead centric diatoms
+Decabromodiphenylethane
+Decabromodiphenyl ether
+Decabromodiphenyl oxide
+Decachlorobiphenyl
+Decafluorobiphenyl
+Decahydronaphthalene
+Decamethylcyclopentasiloxane
+Decane
+Decanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-nonadecafluoro-^^^retired***use Perfluorodecanoic acid
+Decanoic acid, 3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluoro-
+Decanoic acid, 4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-pentadecafluoro-
+Decapoda
+Dechlorane 602
+Dechlorane 603
+Dechloroacetochlor
+Dechloroalachlor
+Dechlorodimethenamid
+Dechlorofipronil
+Dechlorometolachlor
+Declination
+Decylbenzene
+Deethylcyanazine
+Deethylcyanazine acid
+Deethylcyanazine amide
+Dehydroabietic acid
+Dehydroaripiprazole hydrochloride
+Dehydrogenase (corrected for carbon content)
+(-)-delta9-THC-d3
+delta carbon-13/carbon-12
+delta chromium-53/chromium-52
+delta Chromium-53/chromium-52 analytical uncertainty
+.delta.-Hexachlorocyclohexane
+Deltamethrin mixt. with Tralomethrin
+Demeclocycline
+Demicryptochironomus
+Denitrifying bacteria
+Density of water at 20 deg C
+Deoxygenation constant
+Depth, below bottom surface
+Depth, from below top of casing to water level
+Depth, from bottom of the sediment core
+Depth, from ground surface to well water level
+Depth from surface to lower boundary of soil layer
+Depth, max in sampling reach, estimated
+Depth of water column
+Depth, Photic zone includes bottom (Y/N) (choice list)
+Depth, Secchi disk depth
+Depth, Secchi disk depth (choice list)
+Depth, Secchi disk depth reappears
+Depth, Secchi disk visible at bottom (Y/N) (choice list)
+Depth, snow cover
+Depth to bottom of water-bearing zone
+Depth to Ground from Casing Rim
+Depth, total, from below top of casing
+Depth to top of water-bearing zone
+Depth to water from rim of well casing
+Depth to water level below land surface
+Desethylatrazine***retired***use 2-Chloro-4-isopropylamino-6-amino-s-triazine
+Desethyl-desisopropyl Atrazine***retired***use 2-Chloro-4,6-diamino-s-triazine
+Desisopropyl atrazine***retired***use 2-Chloro-6-ethylamino-4-amino-s-triazine
+Desmethylcitalopram
+Desthio-prothioconazole
+Detergent, severity (choice list)
+Dew point
+Diatom conversion factor
+Diatrizoic acid
+Diatrizoic acid-d6
+Dibenz[a,c]anthracene
+Dibenz(a,h)+(a,c) Anthracene
+Dibenz[a,h]acridine
+Dibenz[a,h]anthracene
+Dibenz[a,j]acridine
+Dibenzo(a,h)anthracene-D14
+Dibenzothiophene (C1-C3)
+Dibromoacetic acid
+Dibromoacetonitrile
+Dibromochloroacetonitrile
+Dibromochloroethane
+Dibromochloronitromethane
+Dibromochloropropane
+Dibromodichloromethane
+Dibutyl chlorendate
+Dibutyltin dichloride
+Dicamba
+Dichlobenil
+Dichlofenthion
+Dichlone
+Dichloran
+Dichloroacetic acid
+Dichloroacetonitrile
+Dichlorobenzene
+Dichlorobiphenyl
+Dichlorobromomethane
+Dichlorodifluoromethane***retired***use CFC-12
+Dichloroethane
+Dichloroethylene
+Dichlorofenthion***retired***use Dichlofenthion
+Dichloroiodomethane
+Dichloronaphthalene
+Dichloronitromethane
+Dichlorophenol
+Dichloropropane
+Dichloropropene
+Dichlorotoluene
+Dichlorotrifluoroethane
+Dichlorprop
+Dichlorvos
+Diclofenac
+Diclofenac, 4-hydroxy
+Diclofop
+Diclofop methyl
+Dicofol
+Dicosmoecus
+Dicranota
+Dicrotophos
+Dictya
+Dicyclohexyl adipate
+Dicyclohexyl phthalate
+Dicyclopentadiene
+Didymo Cover
+Diesel and residual range hydrocarbons
+Diesel range organics
+Diethylene glycol
+Diethylene glycol monobutyl ether
+Diethylene glycol monobutyl ether acetate
+Diethylene glycol nonylphenol ether
+Diethylstilbesterol glucuronide
+Difenoconazole
+Difenoconazole-D4
+Dihydrocholesterol
+Dihydrocodeine
+Diisodecyl phthalate
+Diisooctyl phthalate
+Dimethachlor
+Dimethachlor ESA
+Dimethachlor sulfonic acid
+Dimethenamid oxanilic acid
+Dimethenamid sulfinylacetic acid
+Dinitro-o-cresol
+Di-n-octyl phthalate
+Dioctyl adipate
+Dioxin and furan mixture, unspecified
+Dioxin-like PCB cogeners as 2,3,7,8-TCDD TEQs
+Dioxins and furans as 2,3,7,8-TCDD TEQs***retired***use Chlorinated dioxins and furans -- 2,3,7,8 congeners only
+Diplectrona
+Diplocladius
+Dipropyl isocinchomeronate
+Discharge
+Discharge Description (text)
+Discharge Method
+Discharge, Mine
+Discharge - NBO - Float Distance
+Discharge - NBO - Float Time
+Discharge, River/Stream
+Discharge (stage unknown)
+Discoloration (Y/N) (choice list)
+Dissolved inorganic nitrogen/soluble reactive phosphorus ratio
+Dissolved Inorganic Nitrogen/Total Phosphorus ratio
+Dissolved microcystins plus nodularins
+Dissolv Inorganic Nitrogen/Soluble Reactive Phosphorus Ratio
+Distance From Left Bank
+Distance from Shore to Riparian
+Distance from/to
+Distance to Thalweg from Stream Left
+Distillates (petroleum), hydrofined lubricating-oil
+Docosane
+Dodecafluoro-3H-4,8-dioxanonanoate
+Dodecamethylcyclohexasiloxane
+Dodecane
+Dodecylbenzene
+DogBact DNA marker
+Dolichopodidae
+Dolichospermum-specific microcystin (MC) mcyE gene
+Dominant Land Use (choice list)
+Dominant Wolman Pebble Size/Range
+Domoic acid
+Dotriacontane
+Doxorubicin
+Doxycycline
+Drawdown level
+Drospirenone-13C3
+Dry content
+Dry period preceding precipitation
+Dry Solids at 105 C
+Dry Solids at 60 C
+Duration of discharge
+Ecclisomyia
+Ecgonine Methyl Ester
+Ecgonine Methyl Ester-D3
+Ecgonine methyl ester hydrochloride
+Ectemnia
+EDDP perchlorate
+Eggs in Ovaries or Attached to Abdomen
+Eicosane
+Elapsed Time Since Last Measurement
+Elevation, groundwater surface, MSL
+Elevation, land surface, MSL
+Elevation, tailwater surface, MSL
+Elevation, water surface, MSL
+Emamectin benzoate
+Enchytraeidae
+Endochironomus
+Enrofloxacin
+Enterobacter
+Enterobacter cloacae***retired***use Enterobacter cloacae (Monera)
+Enterobacter***retired***use Enterobacter (Monera)
+Enterococci
+Enterococcus
+Enterohemorrhagic E. coli Shiga toxin-1 gene
+Enterohemorrhagic E. coli Shiga toxin-2 gene
+Enterohemorrhagic Escherichia coli
+Entrenchment ratio
+Epi-chlorotetracycline
+Epi-iso-chlorotetracycline
+Epi-oxytetracycline
+Epi-tetracycline
+Epoicocladius
+epsilon-HCH
+EPTC-d14
+EPTC degradate R248722
+Eriocera
+Erosion Causes
+Erythromycin
+Erythromycin A
+Erythromycin-anhydro
+Erythromycin-H20
+Escherichia
+Escherichia coli
+Escherichia coli DNA
+Escherichia coli O157
+Escherichia coli proportional contribution by livestock (%)
+Escherichia coli RNA
+Escitalopram
+Estriol 3-glucuronide
+Estrone-13,14,15,16,17,18-13C6
+Estrone glucuronide
+Estuary or ocean water surface elevation
+Ethane, 1-chloro-1,1-difluoro-
+Ethanesulfonic acid, 2-[1-[difluoro(1,2,2,2-tetrafluoroethoxy)methyl]-1,2,2,2-tetrafluoroethoxy]-1,1,2,2-tetrafluoro-
+Ethanimidothioic acid, N-hydroxy-, methyl ester
+Ethanone, 1-(2,4-dichlorophenyl)-
+Ethenylestradiol 3-glucuronide
+Ethyl acetate
+Ethylene glycol
+Ethylene glycol diethyl ether
+Ethylene glycol monobutyl ether
+Ethylene glycol monoethyl ether acetate
+Ethyl methacrylate
+Ethyl nicotinate-d4
+Eucalyptol
+Exchangeable phosphorus
+Exotic Plant Removal Disturbance (choice list)
+Exotic plant species coverage
+Extended diesel range organics C10-C36
+External condition (text)
+Extractable fuel hydrocarbons (C13-C22 DRO)
+Extractable organic matter (EOM)
+Extract volume
+Fecal Bacteroidetes
+Fecal Coliform
+Fecal Streptococcus Group Bacteria
+Fecundity
+Fenbuconazole
+Ferric ion
+Filamentous Algae Cover
+Filamentous Algae covering streambed (choice list)
+Filamentous Presence
+Fines < 2 mm, reach pebble count (%)
+Fish condition factor
+Fish Cover - Artificial Structures (choice list)
+Fish Cover - Boulders (choice list)
+Fish Cover - Brush/Woody Debris <0.3m (SMALL) (choice list)
+Fish Cover - Filamentous Algae (choice list)
+Fish Cover - Live Trees or Roots (choice list)
+Fish Cover - Macrophytes (choice list)
+Fish Cover - Overhanging Veg. <=1m of Surface (choice list)
+Fish Cover - Undercut Banks (choice list)
+Fish Cover - Woody debris >0.3m (BIG) (choice list)
+Fish Description (text)
+Fish Kill, Severity (choice list)
+Fish Kill (Y/N) (choice list)
+Fish Plug Collected (Y/N) (choice list)
+Fish presence (choice list)
+Fish Recaptured (Y/N) (choice list)
+Fish Sampling Irregularity (choice list)
+Fish Status After Sampling (choice list)
+Fish Tissue Collected (Y/N) (choice list)
+Flatheaded mayfly COI gene
+Flavobacterium
+Floating algae mat - severity (choice list)
+Floating debris - severity (choice list)
+Floating debris (Y/N) (choice list)
+Floating Detergent/Soap - Severity (choice list)
+Floating foam/suds - severity (choice list)
+Floating foam/suds (Y/N) (choice list)
+Floating Garbage Severity (choice list)
+Floating Garbage Severity (choice List)
+Floating or submerged aquatic vegetation (choice list)
+Floating sewage - severity (choice list)
+Floating sewage (Y/N) (choice list)
+Floating sludge - severity (choice list)
+Floating solids, unspecified mix (choice list)
+Floating vegetation severity, choice list
+Flonicamid
+Flood Evidence (text)
+Flood Frequency
+Flood prone area width
+Flow
+Flow, in conduit or treatment plant
+Flow rate
+Flow rate, instantaneous
+Flow runoff
+Flow, runoff
+Flow, severity (choice list)
+Flow, stream class (choice list)
+Flow stream stage (choice list)
+Flow, stream stage (choice list)
+Flucarbazone
+Flucarbazon-sodium
+Fluchloralin
+Fluconazole
+Flucythrinate
+Flufenacet
+Flufenacet ESA
+Flufenacet OA
+Flufenacet oxanilic acid
+Flufenacet sulfonic acid
+Fluocinonide
+Fluopicolide
+Fluorescence, excitation 260 emission 450
+Fluorescence, excitation 275 emission 304
+Fluorescence, excitation 275 emission 340
+Fluorescence, excitation 280 emission 370
+Fluorescence, excitation 300 emission 390
+Fluorescence, excitation 340 emission 440
+Fluorescence, excitation 370 emission 460
+Fluorescence, excitation 390 emission 510
+Fluorescence, excitation 420 emission 460
+Fluorescence index
+Fluorescent dissolved organic matter (FDOM)
+Fluoxetine hydrochloride
+Fluthiacet-methyl
+Flutianil OC 56574
+Flutianil OC 56635
+Fluticasone propionate
+Forb Coverage
+Forcipomyia
+Forest Age (choice list)
+Formation code
+Formetanate hydrochloride
+Formic acid
+Free mineral acidity (FMA)
+FrictionAngle
+Fucoxanthin
+Fuel, Diesel Range (C10-C22)
+Fuel, Diesel Range (C10-C28)
+Fuel, Diesel Range (C10-C32)
+Fuel, Diesel Range (C22-C32)
+Fuel, Diesel Range (C28-C36)
+Fuel, Gasoline Range (C10-C28)
+Fuel, Gasoline Range (C6-C10)
+Full Channel cross-sectional area
+Galactosan
+.gama.-Hexachlorocyclohexane
+gamma-Chlordane***retired***use 2,2,4,5,6,7,8,8-Octachloro-2,3,3a,4,7,7a-hexahydro-4,7-methano-1H-indene
+.gamma.-Chlordene
+.gamma.-Cyhalothrin
+Gamma-cyhalothrin
+gamma-HCH (Lindane)
+Gas bubble severity (choice list)
+Gasoline range organics
+Gasoline Range Organics (C6-C9)
+Gas Range Organics (C6-C10)
+GenBac DNA marker
+Geology Description (text)
+Geomorphic Surfaces Description (text)
+Geomorphic Surface Type (choice list)
+Gillnet Selectivity (choice list)
+Glycine
+Glycine-7-amido-4-methylcoumarin
+Glycine, N-[(1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctyl)sulfonyl]-
+Glycol hydrolyzing bacteria
+Glyphosate-C13N15
+Goeldichironomus
+Grain size, clay (<0.001 MM) - Percent Passing
+Grain size, clay (<0.005 MM) - Percent Passing
+Grain size, clay (<2 um)
+Grain size, coarse sand (>=630 to 2000 um)
+Grain size, coarse silt (>=20 to 63 um)
+Graminoid coverage
+Gran acid neutralizing capacity
+Gross Alpha radioactivity
+Gross alpha radioactivity, (Americium-241 ref std)
+Gross alpha radioactivity, (nat-Uranium ref std)
+Gross alpha radioactivity, (Thorium-230 ref std)
+Gross Beta radioactivity
+Gross beta radioactivity, (Cesium-137 ref std)
+Gross beta radioactivity, (Strontium-Yttrium-90 ref std)
+Ground cover
+Ground coverage bare
+Ground Coverage Bare (choice list)
+Ground Coverage Herbaceous (choice list)
+Ground Cover Standing Water (choice list)
+Growth
+Guaiacol
+Habitat cover, brush and log (%)
+Habitat Cover Extent
+Habitat Cover, Filamentous Algae (choice list)
+Habitat Cover, Macrophytes (choice list)
+Habitat Cover, other (%)
+Habitat Cover, Periphyton (choice list)
+Habitat Cover Type
+Habitat Quality (choice list)
+Habitat Type (choice list)
+Halauxifen acid
+Haloacetic acids
+Halocladius
+Halogenated organics
+Hardness, Calcium
+Hardness, Ca, Mg
+Hardness, carbonate
+Hardness, non-carbonate
+Harmful Algal Blooms Present (Y/N) (choice list)
+Harnischia
+Harnischia curtilamellata
+Harpacticoida
+HCFC-123
+HCFC-123A
+HCFC-21
+HCFC-22
+HCFC-31
+Head Capsule Width
+Helicobacter pylori
+Helicopsyche
+Heneicosane
+Hentriacontane
+Heptachlor
+Heptachlor epoxide
+Heptachlor epoxide A
+Heptachlorobiphenyl
+Heptachlorodibenzofuran
+Heptachlorodibenzo-p-dioxin
+Heptacosane
+Heptadecane
+Heptafluorobutyric acid***retired***use Perfluorobutanoic acid
+Heptanoic acid, 2-ethyl-
+Heptatriacontane
+Herbicide mix, unspecified
+Heterotrissocladius
+Heterotrophic bacteria
+Hexabromocyclododecane
+Hexabromocyclododecane, alpha-
+Hexabromocyclododecane, beta-
+Hexabromocyclododecane, gamma-
+Hexachlorobenzene
+Hexachlorobenzine
+Hexachlorobiphenyl
+Hexachlorobutadiene
+Hexachlorobutene
+Hexachlorocyclohexane
+Hexachlorocyclopentadiene
+Hexachlorodibenzofuran
+Hexachlorodibenzo-p-dioxin
+Hexachloroethane
+Hexachlorophene
+Hexachloropropene
+Hexacosane
+Hexadecane
+Hexadecane, 2,6,11,15-tetramethyl-
+Hexafluoropropylene oxide dimer acid
+Hexamethylcyclotrisiloxane
+Hexane Extractable Material (HEM)
+Hexanoic acid
+Hexanoic acid, 4,4,5,5,6,6,6-heptafluoro-***retired***use 3:3 Fluorotelomer carboxylic acid
+Hexatriacontane
+Hexavalent chromium compounds
+Hexazinone Transformation Product C
+Hexazinone Transformation Product D
+Hexazinone Transformation Product E
+Hexazinone Transformation Product G
+HF183/BacR287 DNA marker
+HFC-152a
+High-temperature coal tar pitch
+Hilsenhoff Biotic Index
+Hindwing Length
+HorBac DNA marker
+Horiz.Dist.Undercut Banks
+Horizontal Distance from waterline to high water mark
+Horizontal Secchi Disk
+Hornblende amphibole***retired***use 2,5,2',5'-Tetrachlorobiphenyl
+Human Influence - Buildings (choice list)
+Human Influence: Commercial (choice list)
+Human Influence: Docks/Boats (choice list)
+Human Influence - Landfill/Trash (choice list)
+Human Influence - Logging Operations (choice list)
+Human Influence - Mining Activity (choice list)
+Human Influence: Orchard (choice list)
+Human Influence: Park Facilities/Man-Made Beach (choice list)
+Human Influence - Park/Lawn (choice list)
+Human Influence - Pasture/Range/Hay Field (choice list)
+Human Influence - Pavement/Cleared Lot (choice list)
+Human Influence - Pipes (Inlet/Outlet) (choice list)
+Human Influence: Power Lines (choice list)
+Human Influence - Road/Railroad (choice list)
+Human Influence - Row Crops (choice list)
+Human Influence - Wall/Dike/Revetment/Riprap/Dam (choice list)
+Human Lachnospiraceae bacteria
+Human Lachnospiraceae - Lachno3 gene
+human-specific Bacteroides species
+Humification index
+Hydraulic Oil
+Hydraulic radius
+Hydraulic Structure (choice list)
+Hydrocarbons
+Hydrocarbons, C25-36
+Hydrocarbons, C>28-C40
+Hydrocarbons, C6 and higher-molecular-weight
+Hydrocarbons, Chlorinated (Unspecified Mix)
+Hydrocarbons, heating value
+Hydrocarbons, petroleum
+Hydrocarbons, total purgeable
+Hydrocarbons, volatile
+Hydrochlorothiazide
+Hydrocinnamic acid
+Hydrocodone
+Hydrocodone-d3
+Hydrocodone-D6
+Hydrocortisone
+Hydrocortisone-d4
+Hydrogen cyanide
+Hydrograph limb (choice list)
+Hydrologic Influence: Culverts (choice list)
+Hydrologic Influence: Overbank flooding (choice list)
+Hydrologic Influence: Precipitation (choice list)
+Hydrologic Influence: Springs (choice list)
+Hydrologic Stressors: Animal Trampling (choice list)
+Hydrologic Stressors: Berms (choice list)
+Hydrologic Stressors: Ditches (choice list)
+Hydrologic Stressors: Field Drainage tiling (choice list)
+Hydrologic Stressors: Roads (choice list)
+Hydrologic Stressors: Vehicle ruts (choice list)
+Hydromorphone hydrochloride
+Hydrophilic fraction of organic carbon
+Hydrophobic fraction of organic carbon
+Hydropsyche
+Hydropsychidae
+Hydrostatic head difference
+Hydroxyacetochlor
+Hydroxyalachlor
+Hydroxymetolachlor
+Ibuprofen-13C3
+Ice cover, floating or solid, as % area estimate
+Ice cover, floating or solid - severity (choice list)
+Ice thickness
+Ice thickness, submerged
+Imazamethabenz acid
+Imazapic
+Imidacloprid
+Imidacloprid-d4
+Imidacloprid desnitro
+Imidacloprid desnitro-olefin
+Imidacloprid desnitro-olefin hydrochloride
+Imidacloprid-olefin
+Imidacloprid-urea
+Impermeable Layer Present (Y/N) (choice list)
+Incised Height
+Indeno (1,2,3-cd) perylene
+Indeno[1,2,3-cd]pyrene
+Individuals examined, actual number
+Indoxacarb
+Inhibited biochemical oxygen demand
+Initial Matrix Color (soil)
+Inorganic antimony(III)
+Inorganic carbon
+Inorganic monomeric aluminum
+Inorganic nitrogen
+Inorganic nitrogen (ammonia, nitrate and nitrite)***retired***use Inorganic nitrogen (NO2, NO3, & NH3)
+Inorganic nitrogen (nitrate and nitrite)
+Inorganic nitrogen (nitrate and nitrite and ammoni
+Inorganic nitrogen (nitrate and nitrite) as N
+Inorganic nitrogen (nitrate and nitrite) ***retired***use Nitrate + Nitrite
+Inorganic nitrogen (NO2, NO3, & NH3)
+Inorganic nitrogen***retired***use Inorganic nitrogen (NO2, NO3, & NH3)
+Inorganic phosphorus
+Insecta
+Insect Infestation Disturbance (choice list)
+Instream Cover (%)
+Instream feature, stream substrate (choice list)
+Inundated or Saturated in Pit (Y/N) (choice list)
+Inundation Evidence: Algal mat or crust (choice list)
+Inundation Evidence: Aquatic invertebrates (choice list)
+Inundation Evidence: Biotic crust (choice list)
+Inundation Evidence: Drainage patterns (choice list)
+Inundation Evidence: Drift Deposits (choice list)
+Inundation Evidence: Iron deposits (choice list)
+Inundation Evidence: Marl deposits (choice list)
+Inundation Evidence: Moss trim lines (choice list)
+Inundation Evidence: Salt crust (choice list)
+Inundation Evidence: Sediment deposits (choice list)
+Inundation Evidence: Sparesely vegetated concave surfaces (choice list)
+Inundation Evidence: Surface soil cracks (choice list)
+Inundation Evidence: True aquatic plants (choice list)
+Inundation Evidence: Water marks (choice list)
+Inundation Evidence: Water stained leaves (choice list)
+Invasive species found (choice list)
+Invasive Species Name
+Invasive Species Prevalence
+Ion Balance
+Ion Balance Difference
+Ionic strength
+Ipconazole
+Iron-related bacteria
+Irradiance (Seabird)
+Isobutyl acetate
+Isobutyl alcohol-d6
+Iso-chlorotetracycline
+Isochlortetracycline
+Isoepichlorotetracycline
+Isomer/Congener 126+178 mixture
+Isomer/Congener 136+163 mixture
+Isomer/Congener 157+201 mixture
+Isopimaric acid
+Isopropyl acetate
+Isoxaflutole acid metabolite RPA 203328
+Ithytrichia
+Ivermectin
+Kellicottia
+Kerosene Range Organics
+Ketoconazole
+Kick Depth
+Kick Time
+Kidneyshell COI gene
+Labeled 1,2,3,4,5,6,7,8-Octachloronaphthalene
+Labeled 1,2,3,4,6,7,8-Heptachlorodibenzofuran
+Labeled 1,2,3,4,6,7,8-Heptachlorodibenzo-p-dioxin
+Labeled 1,2,3,4,7,8,9-Heptachlorodibenzofuran
+Labeled 1,2,3,4,7,8-Hexachlorodibenzofuran
+Labeled 1,2,3,4,7,8-Hexachlorodibenzo-p-dioxin
+Labeled 1,2,3,5,6,7-Hexachloronaphthalene
+Labeled 1,2,3,5,7-Pentachloronaphthalene
+Labeled 1,2,3,6,7,8-Hexachlorodibenzofuran
+Labeled 1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin
+Labeled 1,2,3,7,8,9-Hexachlorodibenzofuran
+Labeled 1,2,3,7,8-Pentachlorodibenzofuran
+Labeled 1,2,3,7,8-Pentachlorodibenzo-p-dioxin
+Labeled 1,3,5,7-Tetrachloronaphthalene
+Labeled 2,3,4,6,7,8-Hexachlorodibenzofuran
+Labeled 2,3,4,7,8-Pentachlorodibenzofuran
+Labeled 2,3,7,8-Tetrachlorodibenzofuran
+Labeled 2,3,7,8-Tetrachlorodibenzo-p-dioxin
+Labeled Decabromodiphenyl Ether
+Lactic Acid
+Lactofen
+Lake Clear to Bottom
+Lake condition (choice list)
+Lake Depth Strata (choice list)
+Lake physical appearance (choice list)
+Lake recreational suitability (choice list)
+Lake suitability for recreation (choice list)
+Lake surface condition (choice list)
+Lake water level (choice list)
+L-Alanine-7-amido-4-methylcoumarin
+L-alanine (corrected for carbon content)
+.lambda.-Cyhalothrin
+Lamotrigine N2-glucuronide
+Land Cover (choice list)
+Land form (choice list)
+Land form, Left (choice list)
+Land Form, Right (choice list)
+Large Woody Debris - LWD density (choice list)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.1-<0.3m; Len:1.5-5m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.1-<0.3m; Len:>15m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.1-<0.3m; Len:5-15m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.3-<0.6m; Len:15-30m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.3-<0.6m; Len:1.5-5m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.3-<0.6m; Len:>15m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.3-<0.6m; Len:>30m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.3-<0.6m; Len:5-15m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.6-<0.8m; Len:15-30m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.6-<0.8m; Len:1.5-5m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.6-<0.8m; Len:>15m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.6-<0.8m; Len:>30m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.6-<0.8m; Len:5-15m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.8-<1.0m; Len:15-30m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.8-<1.0m; Len:>30m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:0.8-<1.0m; Len:5-15m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:>0.8m; Len:1.5-5m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:>0.8m; Len:>15m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:>0.8m; Len:5-15m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:>1.0m; Len:15-30m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:>1.0m; Len:>30m)
+Large Woody Debris Pieces All/Part in BankFull Channel (Dia:>1.0m; Len:5-15m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:0.3-<0.6m; Len:15-30m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:0.3-<0.6m; Len:>30m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:0.3-<0.6m; Len:5-15m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:0.6-<0.8m; Len:15-30m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:0.6-<0.8m; Len:>30m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:0.6-<0.8m; Len:5-15m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:0.8-<1.0m; Len:15-30m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:0.8-<1.0m; Len:>30m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:0.8-<1.0m; Len:5-15m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:>1.0m; Len:15-30m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:>1.0m; Len:>30m)
+Large Woody Debris Pieces All/Part in Wetted Channel (Dia:>1.0m; Len:5-15m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:0.1-<0.3m; Len:1.5-5m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:0.1-<0.3m; Len:>15m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:0.1-<0.3m; Len:5-15m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:0.3-<0.6m; Len:1.5-5m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:0.3-<0.6m; Len:>15m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:0.3-<0.6m; Len:5-15m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:0.6-<0.8m; Len:1.5-5m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:0.6-<0.8m; Len:>15m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:0.6-<0.8m; Len:5-15m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:>0.8m; Len:1.5-5m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:>0.8m; Len:>15m)
+Large Woody Debris Pieces Bridge Above BankFull Channel (Dia:>0.8m; Len:5-15m)
+L-Arginine-7-amido-4-methylcoumarin
+L-arginine aminopeptidase (corrected for carbon content)
+Lasalocid
+Lauric acid
+Leaf Status (choice list)
+Ledge Cover (%)
+Leptoceridae
+Leptocerus
+Leucotrichia
+Levoglucosan
+L-glycine aminopeptidase (corrected for carbon content)
+Life stage (choice list)
+Light attenuation coefficient
+Light, incident
+Light, incident + reflected (ambient)
+Light, (PAR at depth/PAR at surface) x 100
+Light, photosynthetic active radiation at depth (PAR)
+Light, photosynthetic active radiation (PAR)
+Light, underwater extinction coefficient (K)
+Light, underwater incident
+Light, underwater reflected
+Lignosulfonic acid
+Lime (chemical), dolomitic
+Limnochironomus
+Lincomycin
+Linoleic acid
+Lipid (dry) content
+Lipid (wet) content
+Lirceus
+Litter Coverage
+Littoral Fish Microhabitat: Cover Class
+Littoral Fish Microhabitat: Cover Type
+Littoral Fish Microhabitat: Human Disturbance
+Littoral Substrate - Bottom Secondary
+Littoral Substrate - Shore Secondary
+Live centric diatoms
+Livestock Trampling or Grazing Disturbance (choice list)
+L-Leucine 7-amido-4-methylcoumarin
+L-leucine aminopeptidase (corrected for carbon content)
+Lloyd - Zar - Karr Species Diversity Index
+Location in cross section, distance from left bank looking downstream
+Log Cover (%)
+Lomefloxacin
+Lorazepam glucuronide
+Low bank height
+Low bank height ratio
+Low-level Mercury
+Lumbriculidae
+Lumbriculus
+LWD_lg_anc
+LWD_lg_bch
+LWD_lg_wet
+LWD_sm_anc
+LWD_sm_bch
+LWD_sm_wet
+Macro Algae Stream Reach Coverage Average
+Macrobrachium
+Macrohabitat Type - Channel Crossover
+Macrohabitat Type - Constrained Channel
+Macrohabitat Type - Inside Bend
+Macrohabitat Type - Other Channel Type
+Macrohabitat Type - Outside Bend
+Macrohabitat Type - Tributary Mouth
+Macrohabitat Type - Unconstrained Channel
+Macroinvertebrate Dominant Habitat
+Macroinvertebrate Habitat Channel Type
+Macroinvertebrate Habitat Substrate Type
+Macroinvertebrates
+Macroinvertebrate Secondary Habitat
+Macronema
+Macropelopia
+Macrophyte cover
+Macrophytes covering streambed (emergent and submerged) (choice list)
+Macrophytes Extend Lakeward (choice list)
+Macrothricidae
+m and p-Cresol
+Manning's coefficient
+Margalef Taxonomic Diversity Index
+Matric potential
+Max Pool Width
+Mayatrichia
+m-Chloronitrobenzene
+m-Chlorophenol
+m-Chlorophenylpiperazine
+m-Chlorotoluene
+MCPA
+MCPB
+m-Cresol
+m-Cresol compd. with p-cresol (2:1)
+m-cresol mixt. with p-phenol
+m-Cymene
+m-Dichlorobenzene
+Mean PEC Quotient, All analytes
+Mean PEC Quotient, Metals
+Mean PEC Quotient, PAHs
+Mean PEC Quotient, PCBs
+Measured reach length
+Meclofenamic acid
+Meclofenamic acid-d4
+Mecoprop
+Mecoprop-p (mcpp-p)
+Medroxyprogesterone acetate
+Medroxyprogesterone acetate-d6
+Mefenamic acid
+Mefenamic acid 3-hydroxy methyl
+Mefentrifluconazole
+Megestrol acetate
+Melengestrol acetate
+Mercury
+Mesh Type (choice list)
+Mesocyclops
+Metacnephia
+Metconazole
+Methacrylic acid
+Methacrylonitrile
+Methaneselenonic acid
+Methanone, bis(4-chlorophenyl)-
+Methiocarb
+Methiocarb sulfone
+Methocarbamol
+Methoxychlor
+Methyl acetate
+Methyl Acrylate
+Methylanthracene
+Methylarsonic acid
+Methylchrysene
+Methylcyclohexane
+Methylcyclopentane
+Methylene chloride
+Methyl mercaptan
+Methylmercury(1+)
+Methyl methacrylate
+Methylphosphinicopropionic acid
+Methyl salicylate
+Methylseleninic Acid
+Methyl trans-3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropane-1-carboxylate
+Metochlor ESA
+Metolachlor
+Metolachlor-d6
+Metolachlor ESA
+Metolachlor hydroxy morpholinone
+Metolachlor OA
+Metolachlor oxanilic acid
+Metriocnemus
+Mexacarbate
+m-Hydroxybenzoylecgonine
+Miconazole
+Micrasema
+Micro Algae Stream Reach Thickness Average
+Microcricotopus
+Microcystin
+Microcystin dLR
+Microcystin dRR
+Microcystin HilR
+Microcystin HiLR
+Microcystin HtyR
+Microcystin HtYR
+Microcystin LA
+Microcystin LF
+Microcystin LR
+Microcystin LR [DAsp3]
+Microcystin LR, Desmethyl
+Microcystin LR [Dha7]
+Microcystin LR [D-Leu1]
+Microcystin LW
+Microcystin LY
+Microcystin/nodularin genes mcyE/ndaF
+Microcystin RR
+Microcystin RR [DAsp3]
+Microcystins and nodularins
+Microcystins/nodularin
+Microcystin WR
+Microcystin YR
+Microcystis
+Microcystis-specific Microcystin (MC) mcyE gene
+Microhabitats found
+Micrometer Conversion Factor, crustaceans
+Micrometer Conversion Factor, rotifers
+Micrometer units
+Micropsectra
+Microtendipes
+Mikrocodides
+Mineral Spirit Range Organics
+Minocycline
+Modafinil acid
+Moisture content
+Monochlorobiphenyl
+Monocrotaline
+Monocrotaline N-oxide
+Monocrotophos
+Monoethylglycinexylidide
+Monomeric aluminum
+Monomethylarsonic acid***retired***use Methylarsonic acid
+Morphinan-3,6-diol, 7,8-didehydro-4,5-epoxy-17-methyl-(5.alpha.,6.alpha.)-, 3,6-diacetate
+Moss Stream Reach Coverage Average (choice list)
+Motor oil range organic compounds
+Mottles Present (Y/N) (choice list)
+Moxifloxacin
+Moxifloxacin-13C-d3
+m,p-Cresol
+Muscidae
+Mussels observed (choice list)
+Myclobutanil
+Mycobacterium
+Mycophenolate mofetil
+Myristic acid
+Mysidacea
+Mystacides
+N-(2-chloro-5-thiazolyl methyl)-N'-nitroguanidine
+N-(2-chloro-5-thiazolyl methyl)-N'-nitroguanidine (TZNG)
+N-2-Ethylhexylbicycloheptenedicarboximide
+N-(4-Chlorophenyl)-N'-methylurea
+n-Amyl acetate
+Nanocladius
+Nanocladius distinctus
+Naphthacene
+Naphthalene, 1,2,3,4,5,6,7-heptachloro-
+Naphthalene, 1,2,3,4,5,6,8-heptachloro-
+Naphthalene, 1,2,3,4,6-pentachloro-
+Naphthalene, 1,2,3,5,7-pentachloro-
+Naphthalene, 1,2,3,5,8-pentachloro-
+Naphthalene, 1,2,3-trichloro-
+Naphthalene, 2,7-dichloro-
+Naphthalene (C1-C4)
+Naphthalene, decahydro-, trans-
+Naphthalene, heptachloro-
+Naphthalene, tetrachloro-
+n-Butyl acetate
+N-cyclohexyl-1.3-benzothiazole-2-amine
+Nectopsyche
+Neoabietic acid
+Neotrichia
+N-Ethyl-N-(2-hydroxyethyl)perfluorooctanesulfonamide
+N-ethyl perfluoro-1-octanesulfonamide
+N-Ethylperfluorooctane-1-sulfonamide
+N-ethyl Perfluorooctane sulfonamide
+N-Ethylperfluorooctanesulfonamide (N-EtFOSA) (D5, 98%)
+N-Ethylperfluorooctanesulfonamidoacetate
+N-ethyl perfluorooctanesulfonamidoacetic acid
+N-Ethyl-perfluorooctane sulfonamido acetic acid
+N-Ethylperfluorooctanesulfonamidoacetic acid (N-EtFOSAA) (N-ethyl-D5, 98%)
+N-Ethylperfluorooctanesulfonamidoethanol
+N-Ethyl perfluorooctane sulfonamido ethanol
+Neureclipsis
+Nickel
+Nickel-59
+Nickel-63
+Nicosulfuron
+Nicosulfuron-d6
+Nicotinamide
+Nicotine
+Nitrate-reducing bacteria
+Nitrocellulose
+Nitrogen/carbon monoxide
+Nitrogen, mixed forms (NH3), (NH4), organic, (NO2) and (NO3)
+Nitrogenous biochemical oxygen demand
+Nitroglycerin
+N-methylperfluoro-1-octanesulfonamide
+N-Methyl perfluorooctane sulfonamide
+N-Methylperfluorooctanesulfonamide (N-MeFOSA) (D3, 98%)
+N-Methylperfluorooctanesulfonamidoacetate
+N-methyl perfluorooctanesulfonamidoacetic acid
+N-Methylperfluorooctanesulfonamidoacetic acid (N-MeFOSAA) (N-methyl-D3, 98%)
+N-Methylperfluorooctane sulfonamido ethanol
+N,N-Dimethyloctadecylamine
+N,N-Dimethyloctylamine
+Noctuidae
+Nomegestrol acetate
+Nonachlor
+Nonachlor III
+Nonachlorobiphenyl
+Nonacosane
+Nonadecane
+Nonafluoro-3,6-dioxaheptanoic acid***retired***use Perfluoro-3,6-dioxaheptanoic acid
+Nonanoic acid
+Non-apatite inorganic phosphorus
+Nonatriacontane
+Noncarcinogenic polycyclic aromatic hydrocarbons
+Non-lipid organic matter
+Nonpoint source pollution sources
+Non-purgeable Organic Carbon (NPOC)
+Non-viable seed count
+Non-viable seed weight
+Norcarfentanil
+Norfloxacin
+Northern riffleshell COI gene
+Nostoc 16S RNA
+NPS POLLUTION - Domestic Pets Present (Y/N) (choice list)
+NPS POLLUTION - Livestock Present (Y/N) (choice list)
+NPS POLLUTION - Other (Y/N) (choice list)
+NPS POLLUTION - Wildlife Present (Y/N) (choice list)
+Number of Exotic species
+Number of forb species
+Number of graminoid species
+Number of individuals***retired***use Individuals examined, actual number
+Number of native species
+Number of pedicels per sample plant
+Number of seeds with ergots
+Number of seeds with worm holes
+Number of Shrub species
+Number of Tree Species
+Number of vine species
+Nutrient-nitrogen***retired***use TOTAL NITROGEN, MIXED FORMS with speciation AS N
+Nyctiophylax
+Observed Recreational Use - Boating (Y/N) (choice list)
+Observed Recreational Use - Fishing (Y/N) (choice list)
+Observed Recreational Use - Other (Y/N) (choice list)
+Observed Recreational Use - Swimming (Y/N) (choice list)
+o-Chlorophenol
+o-Chlorotoluene
+Ochrotrichia
+o-Cresol
+Octachlorobiphenyl
+Octachlorodibenzo-p-dioxin-C13
+Octachloronaphthalene
+Octachlorostyrene
+Octacosane
+octadecan-1-ol
+Octadecane
+Octadecane, 1-chloro-
+Octadecanoic acid, pentatriacontafluoro-
+Octamethylcyclotetrasiloxane
+Octanal
+Octane
+Octane, 1-chloro-
+Octane, 2,5,6-trimethyl-
+Octanoic acid
+Octanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-pentadecafluoro-, ion(1-)
+Octanoic acid, 3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-
+Octanoic acid, 4,4,5,5,6,6,7,7,8,8,8-undecafluoro-
+Octasulfur
+Octatriacontane
+Octinoxate
+Octylphenol
+Octylphenol diethoxylate
+o-Dichlorobenzene
+Odor (adverse or offensive) (Y/N) (choice list)
+Odor, atmospheric
+Odor severity (choice list)
+Odor type (choice list)
+Oecetis
+Off Channel (Y/N) (choice list)
+Ofloxacin
+Oil and Grease, surface slick/sheen - severity (choice list)
+Oil and Grease surface slick/sheen (Y/N) (choice list)
+Oil range organics
+Oil range organics C28-C35
+Oil slick coverage severity, choice list
+Oil slick severity, choice list
+Okadaic acid
+Oleandomycin phosphate
+Oleic acid
+Oligochaeta
+Onocosmoecus
+o,p'-Methoxychlor
+Optical brightener fluorescence (fOB)
+Optical brightener relative fluorescence (fOB)
+Optical brighteners
+Optical Brighteners (choice list)
+Optical brighteners fluorescent whitening agents by fluorescence
+Optical density
+Orconectes
+Organic acids
+Organic anions
+Organic carbon
+Organic carbon/organic nitrogen ratio
+Organic compounds
+Organic Fraction
+Organic halides, total -- SWDA NPDWR
+Organic matter
+Organic monomeric aluminum
+Organic Nitrogen
+Organic phosphorus
+Organics mix, unspecified
+Organics semivolatile mix, unspecified
+Organics volatile mix, unspecified
+Organochlorine pesticides
+Organophosphorus pesticides
+Orthocladius
+Orthotrichia
+Osmotic pressure
+Other Disturbance (choice list)
+Other Hydrologic Evidence: Frost-heave hummocks (choice list)
+Other Hydrologic Evidence: Geomorphic position (choice list)
+Other Hydrologic Evidence: Microtopographic relief (choice list)
+Other Hydrologic Evidence: Raised ant mounds (choice list)
+Other Hydrologic Evidence: Shallow aquitard (choice list)
+Other Hydrologic Evidence: Sphagnum moss (choice list)
+Other Hydrologic Evidence: Stunted or stressed plants (choice list)
+Otolith Collected (Y/N) (choice list)
+Overhead Cover
+Oxacillin
+Oxazepam glucuronide
+Oxcarbazepine
+Oxidation reduction potential (ORP)
+Oxidized Matrix Color (soil)
+Oxirane, 2-(chloromethyl)-2-methyl
+Oxolinic acid
+Oxychlordane
+Oxycodone-d3
+Oxycodone-d6
+o-Xylene, mixt. with m-xylene and p-xylene
+Oxymorphone glucuronide
+Oxytetracycline
+Oxytetracycline calcium
+Pacifastacus
+Paclobutrazol
+Palmitic acid
+Palustric acid
+Parachaetocladius
+Parachironomus
+Parachironomus monochromus
+Parachironomus sublettei
+Paracladopelma
+Paracricotopus
+Parametriocnemus
+Parapsyche
+Paraquat dichloride
+Paratrichocladius
+Partial Pressure CO2
+Partial Pressure of Carbon Dioxide
+Particle distribution
+Particle size
+Particle size, <0.001 mm
+Particle size, 0.002.mm
+Particle size, 0.016 mm
+Particle size, 0.5 inch (12.5mm)
+Particle size, 1/2 inch (12.5mm)
+Particle size, 1/4 inch (6.3mm)
+Particle size, 1.5 inch (37.5mm)
+Particle size, 1.5 inch (38.1mm)
+Particle size, 1 inch (25.0mm)
+Particle size, 1 inch (25.40mm)
+Particle size, 2 inch, (50.80mm)
+Particle size, 2 inch, (50mm)
+Particle size, 3/4 inch (19.05mm)
+Particle size, 3/4 inch (19.0mm)
+Particle size, 3/8 inch (9.525mm)
+Particle size, 3/8 inch (9.5mm)
+Particle size, 3 inch, (75.0mm)
+Particle size, 3 inch, (76.20mm)
+Particle size, Hydrometer (0.001mm)
+Particle size, Hydrometer (0.004mm)
+Particle size, Hydrometer (0.007mm)
+Particle size, Hydrometer (0.010mm)
+Particle size, Hydrometer (0.014mm)
+Particle size, Hydrometer (0.023mm)
+Particle size, Hydrometer (0.036mm)
+Particle size, Hydrometer (.008 mm)
+Particle size, Hydrometer (.011 mm)
+Particle size, Hydrometer (.015 mm)
+Particle size, Hydrometer (.026 mm)
+Particle size, Hydrometer (.040 mm)
+Particle size, Sieve No. 04, 4 mesh, (4.75mm)
+Particle size, Sieve No. 05, 5 mesh, (4.00mm)
+Particle size, Sieve No. 08, 8 mesh, (2.36mm)
+Particle size, Sieve No. 100, 100 mesh, (0.150mm)
+Particle size, Sieve No. 10, 9 mesh, (2.00mm)
+Particle size, Sieve No. 120, 115 mesh, (0.125mm)
+Particle size, Sieve No. 140, 150 mesh, (0.106mm)
+Particle size, Sieve No. 18, 16 mesh, (1.00mm)
+Particle size, Sieve No. 200, 200 mesh, (0.075mm)
+Particle size, Sieve No. 20, 20 mesh, (0.850mm)
+Particle size, Sieve No. 230, 250 mesh, (0.063mm)
+Particle size, Sieve No. 270, 270 mesh, (0.053mm)
+Particle size, Sieve No. 35, 32 Mesh, (0.425mm)
+Particle size, Sieve No. 35, 32 Mesh, (0.5 mm)
+Particle size, Sieve No. 40, 35 mesh, (0.425mm)
+Particle size, Sieve No. 450, 450 mesh, (0.032mm)
+Particle size, Sieve No. 60, 60 mesh, (0.250mm)
+Particle size, Sieve No. 70, 65 mesh, (0.212mm)
+Particle size, Sieve No. 80, 80 mesh, (0.180mm)
+Particle size (size/range in result Particle Size Basis)
+Particulate Inorganic Carbon
+Particulate Inorganic Phosphorus
+Particulate microcystins/nodularin
+Particulate nitrogen/particulate organic carbon
+Particulate organic carbon
+Particulate Organic Nitrogen and Particulate Nitrogen
+PBDE Isomer/Congener 154+PBB153 mixture
+PBDE Isomer/Congener 156+169 mixture
+PCB-100/194
+PCB-105/127
+PCB-105/132
+PCB-105/132/153
+PCB-106/107
+PCB-106/118
+PCB-107/108
+PCB-107/109
+PCB-107/123
+PCB-107/124
+PCB-108/112
+PCB-108/118
+PCB-108/124
+PCB-109/123
+PCB-110/115
+PCB-110/120
+PCB-110 + 2,4-DDD
+PCB-111/115
+PCB-111/117
+PCB-112/119
+PCB-114/122
+PCB-114/131
+PCB-115/87
+PCB-116/117
+PCB-116/125
+PCB-117/116/85/110/115
+PCB-117/136
+PCB-121/131 + Nonachlor, cis-
+PCB-12/13
+PCB-122/131
+PCB-122/165
+PCB-123/149
+PCB-123/153
+PCB-124/135/144
+PCB-124/135/144/147
+PCB-124/147
+PCB-128/162
+PCB-128/166
+PCB-128/167
+PCB-128/185
+PCB-129/138/160/163
+PCB-129/138/163
+PCB-129/178
+PCB-130/137/176
+PCB-131/133
+PCB-131/133/142
+PCB-131/142
+PCB-131/142/165
+PCB-131/146
+PCB-131/165
+PCB-132/146
+PCB-132/153
+PCB-132/161
+PCB-132/168
+PCB-13/27
+PCB-133/134
+PCB-133/142
+PCB-133/149
+PCB-134/143
+PCB-135/144
+PCB-135/144/147/127
+PCB-135/151
+PCB-135/151/154
+PCB-136/148
+PCB-136/154
+PCB-137/164
+PCB-137/176
+PCB-137/176/130
+PCB-138/158
+PCB-138/160
+PCB-138/163
+PCB-138/163/164
+PCB-139/140
+PCB-139/149
+PCB-141/179
+PCB-142/146/161
+PCB-145/148
+PCB-146/165
+PCB-147/149
+PCB-15/17
+PCB-15/18
+PCB-153/168
+PCB-153/173/201
+PCB-156/157
+PCB-156/171/202
+PCB-157/173/201
+PCB-157/200
+PCB-158/160
+PCB-163/164
+PCB-16/32
+PCB-170/190
+PCB-171/156 + Unknown tetra-BDE
+PCB-171/173
+PCB-171/201
+PCB-171/202
+PCB-17/18
+PCB-172/192
+PCB-172/197
+PCB-174/181
+PCB-178/186
+PCB-180/193
+PCB-182/187
+PCB-18/30
+PCB-183/185
+PCB-194/205
+PCB-195/207
+PCB-195/208
+PCB-196/203
+PCB-197/200
+PCB-198/199
+PCB-20/21/33
+PCB-202/171/176
+PCB-20/23
+PCB-20/28
+PCB-203/195
+PCB-20/33
+PCB-21/33
+PCB-21/33/53
+PCB-22/51
+PCB-23/34
+PCB-24/27
+PCB-26/29
+PCB-27/33/53
+PCB-28/31
+PCB-34/54
+PCB-37/41
+PCB-37/42
+PCB-37/42/59
+PCB-40/103
+PCB-40/41/71
+PCB-40/57
+PCB-40/71
+PCB-4/10
+PCB-41/64
+PCB-41/64/68
+PCB-41/64/68/71
+PCB-41/64/71
+PCB-41/64/71/72
+PCB-41/64/72
+PCB-41/71
+PCB-42/59
+PCB-43/49
+PCB-43/52
+PCB-43/73
+PCB-44/47/65
+PCB-45/51
+PCB-46/69/73
+PCB-47/104
+PCB-47/48
+PCB-47/48/75
+PCB-47/75
+PCB-48/75
+PCB-49/69
+PCB-50/53
+PCB-52/43
+PCB-52/69
+PCB-52/73
+PCB-55/91
+PCB-56/60
+PCB-56/60/85
+PCB-56/60/92 + Chlordane, trans-
+PCB-56/84
+PCB-5/8
+PCB-58/63
+PCB-59/62/75
+PCB-61/70
+PCB-61/70/74/76
+PCB-61/74
+PCB-62/65
+PCB-63/93
+PCB-64/71
+PCB-64/71/72
+PCB-64/72
+PCB-65/75
+PCB-66/76
+PCB-66/76/80
+PCB-66/80
+PCB-66/91
+PCB-66/95
+PCB-70/74/76
+PCB-70/76
+PCB-77/110
+PCB-77/136
+PCB-77/144
+PCB-7/9
+PCB-80/95
+PCB-81/87
+PCB-82/151
+PCB-83/108
+PCB-83/109
+PCB-83/119
+PCB-83/120
+PCB-83/99
+PCB-84/89/92
+PCB-84/90/101
+PCB-84/92
+PCB-85/110/120
+PCB-85/115/154
+PCB-85/116
+PCB-85/116/117
+PCB-85/120
+PCB-86/125
+PCB-86/87/97/108/119/125
+PCB-86/87/97/109/119/125
+PCB-86/87/97/111/117/125
+PCB-86/97
+PCB-86/97/117
+PCB-86/97/125
+PCB-87/111/115
+PCB-87/115
+PCB-87/115/116
+PCB-87/117
+PCB-87/117/125
+PCB-88/121
+PCB-88/91
+PCB-89/113
+PCB-89/90/101
+PCB-90/101
+PCB-90/101/113
+PCB-91/121
+PCB-93/100
+PCB-93/95
+PCB-93/95/121
+PCB-93/95/98/100/102
+PCB-93/95/98/102
+PCB-93/98/100/102
+PCB-93/98/102
+PCB-95/100
+PCB-95/93/100
+PCB-95/98/102
+PCB-96/103
+PCB-97/116/117
+PCB-98/102
+PCB congener 202-13C12
+p-Chloroaniline
+p-Chlorobenzotrifluoride
+p-Chloro-m-cresol
+P-Chlorophenol
+p-Chlorophenyl phenyl ether
+p-Chlorotoluene
+PCN-28/36
+PCN-64/68
+PCN-66/67
+PCN-71/72
+p-Cresol
+p-Cumylphenol
+p-Cymene
+p-Dichlorobenzene
+Pedestal Development Erosion Class (choice list)
+Pedicia
+Peloscolex
+Penciclovir
+Penicillin G
+Penicillin V
+Pentacene
+Pentachloroanisole
+Pentachlorobenzene
+Pentachlorobiphenyl
+Pentachlorodibenzofuran
+Pentachlorodibenzo-p-dioxin
+Pentachloroethane
+Pentachloronaphthalene
+Pentachloronitrobenzene
+Pentachlorophenol
+Pentachlorophenol-13C6
+Pentacosane
+Pentadecane
+Pentadecane, 2,6,10-trimethyl-
+Pentadecanoic acid
+Pentanedioic acid
+Pentatriacontane
+Pentazocine
+Percent abundance
+Percent Cover Vegetation (%)
+Percent Residue
+Percent Solids
+Perchlorate
+Perfluoro[1,2-13C2]decanoic acid
+Perfluoro[1,2-13C2]dodecanoic acid
+Perfluoro[1,2-13C2]hexadecanoic acid
+Perfluoro[1,2-13C2]hexanoic acid
+Perfluoro[1,2-13C2]tetradecanoic acid
+Perfluoro[1,2-13C2]undecanoic acid
+Perfluoro[1,2,3,4-13C4]butanoic acid
+Perfluoro[1,2,3,4-13C4]octanoic acid
+Perfluoro[1,2,3,4,5-13C5]nonanoic acid
+Perfluoro[1,2,3,4,5,6,7-13C7]undecanoic acid
+Perfluoro[1,2,3,4,6-13C5]hexanoic acid
+Perfluoro-1-decanesulfonic acid***retired***use 1-Decanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heneicosafluoro-
+Perfluoro-1-dodecanesulfonate
+Perfluoro-1-nonanesulfonic acid
+Perfluoro-1-octanesulfonamide***retired***use Perfluorooctanesulfonamide
+Perfluoro(2-ethoxyethane)sulfonic acid
+Perfluoro-3,5,7,9,11-pentaoxadodecanoic acid
+Perfluoro-3,6-dioxaheptanoic acid
+Perfluoro-3-methoxypropanoic acid
+Perfluoro-4-isopropoxybutanoic acid
+Perfluoro(4-methoxybutanoic) acid
+Perfluorobutanesulfonic acid
+Perfluorobutanoic acid
+Perfluorodecanesulfonate
+Perfluorodecane sulfonate
+Perfluorodecanoate
+Perfluorodecanoic acid
+Perfluorododecanesulfonate
+Perfluorododecanesulfonic acid
+Perfluorododecanoate
+Perfluorododecanoic acid
+Perfluoroheptane sulfonate***retired***use 1-Heptanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,7-pentadecafluoro-
+Perfluoroheptanesulfonic Acid***retired***use 1-Heptanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,7-pentadecafluoro-
+Perfluoroheptanoic acid
+Perfluorohexadecanoic acid***retired***use Perfluoropalmitic acid
+Perfluorohexanesulfonic acid
+Perfluorohexanoic acid
+Perfluorolauric acid***retired***use Perfluorododecanoic acid
+Perfluoromyristic acid***retired***use Perfluorotetradecanoic acid
+Perfluoro-n-(2,3,4-13C3)butanoic acid
+Perfluorononanoic acid
+Perfluorooctanesulfonamide
+Perfluorooctane sulfonamide***retired***use Perfluorooctanesulfonamide
+Perfluorooctanesulfonate
+Perfluorooctane sulfonate
+Perfluorooctanesulfonate (PFOS)
+Perfluorooctane sulfonic acid
+Perfluorooctanoate (anionic form)
+Perfluorooctanoic acid
+Perfluoropalmitic acid
+Perfluoropentane sulfonic acid
+Perfluoropentanesulfonic acid
+Perfluoropentanoic acid
+Perfluorotetradecanoate
+Perfluorotetradecanoic acid
+Perfluorotridecanoate
+Perfluorotridecanoic acid
+Perfluoroundecanoate
+Perfluoroundecanoic acid
+Perfluorovaleric acid
+Pericoma
+Periphyton Cover
+Periphyton productivity
+PeriSubCrs
+Pesticide mix, unspecified
+Petroleum hydrocarbons (C9-C44)
+Petroleum hydrocarbons, total extractable
+PFAS Total, Ionic Compounds
+Phaenopsectra
+Phaeophytin - Periphyton (attached)
+Phalacrocera
+Phenacetin
+Phenanthrene + anthracene(C1-C4) mix, unspecified
+Phenol, 4,5-dichloro-2-methoxy-
+Phenol, 4-chloro-2-methoxy-
+Phenolics
+Phenylacetic acid
+Pheophytin/Chlorophyll ratio
+Pheopigments of Chlorophyll
+phosphatase (corrected for carbon content)
+Phosphated pesticides
+Phosphorus, Particulate Organic
+Phosphorus (white or yellow)
+Phthalic acid
+Phthalic anhydride
+Phycocyanin
+Phycocyanin (probe)
+Phycocyanin (probe relative fluorescence)
+Phycocyanins
+Phycoerythrin
+Phycoerythrin fluorescence (fPE)
+Phycoerythrin (PE)
+Phylloicus
+Phylocentropus
+Phytoplankton productivity
+Picarbutrazox
+Picarbutrazox TZ-1E
+Picloram
+Picoxystrobin
+Picric acid
+Pig-1 Bac DNA marker
+Pig-2 Bac DNA marker
+Pig2Bac DNA marker
+Pimaric acid
+Piperidine, 1-(1-phenylcyclohexyl)-
+Piperidine, 1-(1-phenylcyclohexyl)-, hydrochloride
+Piscicola
+Piscicolidae
+Placobdella
+Planktothrix-specific microcystin (MC) mcyE gene
+Plant height (Above water)
+Plasticity index
+Plastic limit
+Plastics
+Plecoptera
+Plecopteracoluthus
+Plutonium-239 and Plutonium-240 combined
+p-Octylphenol
+Point Source Pollution - Outfall Pipe Discharging (Y/N) (choice list)
+Point Source Pollution - Outfall Pipe Present (Y/N) (choice list)
+Polycelis coronata
+Polycentropodidae
+Polycentropus
+Polychlorinated biphenyls
+Polychlorinated napthalenes (PCNs)
+Polychlorinated terphenyls
+Polycyclic aromatic hydrocarbons
+Polycyclic aromatic hydrocarbons as benzo[a]pyrene TEQ
+Polycyclic aromatic hydrocarbons, high molecular weight
+Polycyclic aromatic hydrocarbons, low molecular weight
+Polyethylene glycol
+Polypropylene glycol
+Pool Count
+Pool Velocity
+Population diversity, fish, # of species
+Population diversity, macroinvertebrates, # of species
+Population diversity, phytoplankton, # of species
+Potassium 11-chloroeicosafluoro-3-oxaundecane-1-sulfonate
+Potassium 9-chlorohexadecafluoro-3-oxanonane-1-sulfonate
+Potential Sources
+p,p'-Methoxychlor
+Practicing Erosion control (Y/N) (choice list)
+Precipitation
+Precipitation 120hr prior to monitoring event amount
+Precipitation 24hr prior to monitoring event amount
+Precipitation 24hr prior to monitoring event (choice list)
+Precipitation 36hr prior to monitoring event amount
+Precipitation 48hr prior to monitoring event amount
+Precipitation 48hr prior to monitoring event (choice list)
+Precipitation 72hr prior to monitoring event amount
+Precipitation (CA SWAMP) (choice list)
+Precipitation during activity (choice list)
+Precipitation event duration
+Precipitation, how heavy (choice list)
+Precipitation Intensity (choice list)
+Precipitation Last 24hrs (CA SWAMP) (choice list)
+Precipitation, time since event
+Precipitation volume
+Preconsolidation Pressure (Pc)
+Presence of exotic species (Y/N) (choice list)
+Presence of pathogens or pests (choice list)
+Primary productivity
+Primary/ Secondary surrounding landuse (choice list)
+Prior Precipitation (text)
+Pristine (choice list)
+Procambarus
+Prochloraz
+Procladius
+Procladius bellus
+Productivity, Bacterial Carbon Production
+Productivity, photosynthetic rate, carbon production
+Progesterone-13C3
+Promecard
+Propachlor
+Propachlor ESA
+Propachlor OA
+Propachlor oxanilic acid
+Propamocarb
+Propanoic acid, 2,2,3-trifluoro-3-[1,1,2,2,3,3-hexafluoro-3-(trifluoromethoxy)propoxy]-
+Propanoic Acid, 2-Oxo-
+Propiconazole
+Propionic acid
+Propoxycarbazone-sodium
+Propyl acetate
+Propylene glycol
+Propylene glycol allyl ether
+Propylthiouracil
+Protactinium-231
+Protactinium-233
+Protactinium-234
+Protactinium-234m
+Prothioconazole
+Prothioconazole-desthio
+Psectrocladius
+Psectrotanypus
+Pseudochironomus
+Pseudochironomus articaudus
+Pseudochironomus fulviventris
+Pseudochironomus pseudoviridis
+psi,psi-Carotene, 7,7,8,8,11,11,12,12,15,15-decahydro-
+Psychoda
+Psychodidae
+Psychoglypha
+Psychomyia
+Pterodrilus alcicornus
+Pteronarcella
+Pteronarcys
+Pycnopsyche
+Pyraclostrobin
+Quinclorac
+Ractopamine
+Radioactivity, gross
+RBP2, Aquatic Vegetation, Dominant Type & Species (choice list)
+RBP2, Aquatic vegetation, portion of reach with AV (%)
+RBP2, Habitat type, bedrock (%)
+RBP2, Habitat Type, bedrock (%)
+RBP2, Habitat type, canopy (%)
+RBP2, Habitat type, general comments
+RBP2, Habitat type, gravel-cobble (%)
+RBP2, Habitat type, large woody debris (%)
+RBP2, Habitat type, leaf packs (%)
+RBP2, Habitat type, sand-silt-mud-muck (%)
+RBP2, Habitat type, small woody debris (%)
+RBP2, Habitat type, submerged macrophytes (%)
+RBP2, High G, Bank Stability, Left Bank (choice list)
+RBP2, High G, Bank Stability, Right Bank (choice list)
+RBP2, High G, Channel Alteration (choice list)
+RBP2, High G, Channel Flow Status (choice list)
+RBP2, High G, Embeddedness (choice list)
+RBP2, High G, Epifaunal Substrate/Available Cover (choice list)
+RBP2, High G, Frequency of Riffles (or bends) (choice list)
+RBP2, High G, habitat assessment total score
+RBP2, High G, Riparian Vegetative Zone Width, Left Bank (choice list)
+RBP2, High G, Riparian Vegetative Zone Width, Right Bank (choice list)
+RBP2, High G, Sediment Deposition (choice list)
+RBP2, High G, Vegetative Protection, Left Bank (choice list)
+RBP2, High G, Vegetative Protection, Right Bank (choice list)
+RBP2, High G, Velocity/Depth Regime (choice list)
+RBP2, Instream Features, Canopy Cover (choice list)
+RBP2, Instream Features, Channelized (Y/N) (choice list)
+RBP2, Instream Features, Dam Present (Y/N) (choice list)
+RBP2, Instream features, est. reach length
+RBP2, Instream features, est. stream width
+RBP2, Instream features, high water mark
+RBP2, Instream features, sampling reach area
+RBP2, Instream features, surface velocity (at thalweg)
+RBP2, Large woody debris, density of LWD (LWD/reach area)
+RBP2, Low G, Bank Stability, Left Bank (choice list)
+RBP2, Low G, Bank Stability, Right Bank (choice list)
+RBP2, Low G, Bank Stability, Sum of L/R Bank Scores (choice list)
+RBP2, Low G, Channel Alteration (choice list)
+RBP2, Low G, Channel Flow Status (choice list)
+RBP2, Low G, Channel Sinuosity (choice list)
+RBP2, Low G, Epifaunal Substrate/Available Cover (choice list)
+RBP2, Low G, habitat assessment total rating
+RBP2, Low G, habitat assessment total score
+RBP2, Low G, Pool Substrate Characterization (choice list)
+RBP2, Low G, Pool Variability (choice list)
+RBP2, Low G, Riparian Vegetative Zone Width, Left Bank (choice list)
+RBP2, Low G, Riparian Vegetative Zone Width, Right Bank (choice list)
+RBP2, Low G, Riparian Veg. Zone Width, Sum of L/R Bank (choice list)
+RBP2, Low G, Sediment Deposition (choice list)
+RBP2, Low G, Vegetative Protection, Left Bank (choice list)
+RBP2, Low G, Vegetative Protection, Right Bank (choice list)
+RBP2, Low G, Vegetative Protection, Sum of L/R Bank Scores (choice list)
+RBP2, Riparian Vegetation, Dominant Species Present (choice list)
+RBP2, Sediment/Substrate, Deposits (choice list)
+RBP2, Sediment/Substrate, Embedded Stone Undersides Black (choice list)
+RBP2, Sediment/Substrate, Odors (choice list)
+RBP2, Sediment/Substrate, Oils (choice list)
+RBP2, Stream character, catchment area
+RBP2, Stream Character, Stream Origin (choice list)
+RBP2, Stream Character, Stream Subsystem (choice list)
+RBP2, Stream Character, Stream Type (choice list)
+RBP2, Substrate, inorganic, bedrock
+RBP2, Substrate, Inorganic, boulder, >256 mm
+RBP2, Substrate, inorganic, clay, <0.004 mm
+RBP2, Substrate, inorganic, cobble, 64-256 mm
+RBP2, Substrate, inorganic, gravel, 2-64 mm
+RBP2, Substrate, inorganic, sand, 0.06-2.0 mm
+RBP2, Substrate, Inorganic, Silt, 0.004-0.06 mm
+RBP2, Substrate, organic, detritus, sticks, wood, etc. (CPOM)
+RBP2, Substrate, organic, marl, grey shell fragments
+RBP2, Substrate, organic, muck-mud, black-fine (FPOM)
+RBP2, Water Quality, Turbidity (choice list)
+RBP2, Water Quality, Water Odors (choice list)
+RBP2, Water Quality, Water Surface Oils (choice list)
+RBP2, Watershed, Local Erosion (choice list)
+RBP2, Watershed, Local NPS Pollution (choice list)
+RBP2, Watershed, Predominant Surrounding Landuse (choice list)
+RBP2, weather condition, general observation (text)
+RBP2, Weather Condition, Heavy Rain in Last 7 Days, Y/N (choice list)
+RBP2, Weather Condition, Now (choice list)
+RBP2, Weather Condition, Past 24 Hours (choice list)
+RBP3, Riffle/Run, Embeddedness (choice list)
+RBP3, Riffle/Run, Epifaunal Substrate (choice list)
+RBP3, Riffle/Run, Sediment Deposition (choice list)
+RBP3, Riffle/Run, Velocity/ Depth Regimes (choice list)
+RBP Bank Stability, Left (choice list)
+RBP Bank Stability, Right (choice list)
+RBP Bank Stability, Sum of L/R Bank Scores (choice list)
+RBP Bank Vegetative Protection, Left (choice list)
+RBP Bank Vegetative Protection, Right (choice list)
+RBP Bank Vegetative Protection, Sum of L/R Bank Scores (choice list)
+RBP Bank Vegetative Stability, Left (choice list)
+RBP Bank Vegetative Stability, Right (choice list)
+RBP Canopy Cover (choice list)
+RBP Channel Alteration (choice list)
+RBP Channel Flow Status (choice list)
+RBP Channelized Y/N (choice list)
+RBP Channel Sinuosity (choice list)
+RBP Embeddedness (choice list)
+RBP Epifaunal Substrate (choice list)
+RBP Frequency of Riffles (choice list)
+RBP High water mark
+RBP Local Watershed Erosion (choice list)
+RBP Local Watershed NPS Pollution (choice list)
+RBP Pool Substrate (choice list)
+RBP Pool Variability (choice list)
+RBP Predominant Surrounding Land Use (choice list)
+RBP Riparian Vegetative Zone Width, Sum of L/R Bank Scores (choice list)
+RBP Sediment Deposition (choice list)
+RBP Sediment Odors (choice list)
+RBP Sediment Oils (choice list)
+RBP Stream Type (choice list)
+RBP Stream Velocity
+RBP Stream width
+RBP Substrate - Bedrock
+RBP Substrate - Cobbles 64-256 mm
+RBP Substrate - Detritus - Coarse Particulate
+RBP Substrate - Muck/Mud - Very Fine Particles
+RBP Turbidity Code (choice list)
+RBP Undersides of Loose Stones Black Y/N (choice list)
+RBP Water Odors (choice list)
+RBP Water Surface Oils (choice list)
+Reach Length, Downstream
+Reach Length, Upstream
+Reaction lag time, (BOD)
+Reaction lag time, (CBOD)
+Reaction lag time, (NBOD)
+Recent Fire Disturbance (choice list)
+Recent Flooding Disturbance (choice list)
+Recompression Index
+Recreational Use
+Recreation Use Disturbance (choice list)
+Redoximorphic Features (%)
+Redoximorphic Features (choice list)
+Redoximorphic Features Color: Chroma
+Redoximorphic Features Color: Hue
+Redoximorphic Features Color: Value
+Refined used lubricating oils
+Refractive Index (RI)
+Relative abundance
+Relative Air Temperature (choice list)
+Relative Density Species
+Relative percent difference
+Reoxygenation constant
+Reproduction
+Retinoic acid
+Rheocricotopus
+Rhodamine WT
+Rhyacophila
+Rhyacophila fuscula
+Rhynchobdellida
+Riffle, Bedrock (%)
+Riffle, Cobble (%)
+Rill/Gully Erosion Class (choice list)
+Riparian Area Description
+Riparian - Buildings - Industrial (choice list)
+Riparian - Buildings - Residential (choice list)
+Riparian - Dam (choice list)
+Riparian - Docks or marinas (choice list)
+Riparian - Grazing (choice list)
+Riparian - Mining (choice list)
+Riparian - Other (choice list)
+Riparian - Outlet or intake pipes (choice list)
+Riparian - Parks or lawns (choice list)
+Riparian - Pavement (choice list)
+Riparian - Recent logging (choice list)
+Riparian - Rip Rap (choice list)
+Riparian - Roads or rails (choice list)
+Riparian - Row crops (choice list)
+Riparian - Trash (choice list)
+Riparian vegetation composition (choice list)
+Riparian vegetation density (choice list)
+Riparian vegetation, dominant species present
+Riparian Width, Both Banks
+Riparian Width LDB
+Riparian Width RDB
+Riparian Zone Left Bank Plant Cover - Exposed Soil
+Riparian Zone Left Bank Plant Cover - Grass Low Plants
+Riparian Zone Left Bank Plant Cover - Other (rip rap, concrete, etc)
+Riparian Zone Left Bank Plant Cover - Shrubs/Low Trees
+Riparian Zone Left Bank Plant Cover - Trees
+Riparian Zone Right Bank Plant Cover - Exposed Soil
+Riparian Zone Right Bank Plant Cover - Grass Low Plants
+Riparian Zone Right Bank Plant Cover - Other (rip rap, concrete, etc)
+Riparian Zone Right Bank Plant Cover - Shrubs/Low Trees
+Riparian Zone Right Bank Plant Cover - Trees
+Ritalinic acid
+River/stream channel slope
+Road or Track Disturbance (choice list)
+Robackia
+Rock Cover (%)
+Rocky Substrate (choice list)
+Rooted or floating plants restrict access to waterbody (Y/N) (choice list)
+Root weight
+Roxithromycin
+(RS)-AMPA (Aminomethyl phosphonic acid)
+Rum2Bac DNA marker
+Ruminant Bacteroides
+Ruthenium Radionuclides
+Saflufenacil
+Salicylic acid
+Salicylic acid-d4
+Salinomycin
+Sample analytical volume
+Sample collection general mode (choice list)
+Sample flow volume
+Sample location, distance downstream
+Sample location, distance upstream
+Sample location, relative to right bank, looking downstream
+Sandaracopimaric acid
+Sandy Substrate (choice list)
+Sarafloxacin
+Saturated/Noncohesive soils (Y/N) (choice list)
+Saturation Index Calcite
+Saturation Index Chalcedony
+Scale Card Number (Fish) (text)
+Scale Focus Radius (Fish)
+Scale Radius (Fish)
+Scandium
+Seagrass Cover (choice list)
+Sea waves severity (choice list)
+sec-Acetochlor oxanilic acid
+sec-Alachlor oxanilic acid
+sec-Alachlor sulfonic acid
+Secbumeton
+Secbutabarbital
+sec-Butylbenzene
+Secchi depth
+Secchi, Horizontal Distance
+Secchi Reading Condition (choice list)
+Secobarbital-d5
+Seconal
+Second PCB total for IADN
+Second Suite of PCBs in air from Hoff, 1999
+Sediment compaction
+Sediment, inorganic, classification (choice list)
+Sediment, organic, classification (choice list)
+Sediment percent organic
+Sediment/ Substrate Odors (choice list)
+Selenium Dry Weight
+Selenocyanate
+Senecionine
+Senecionine N-oxide
+Seneciphylline
+Seneciphylline N-oxide
+S-Ethyl dipropylthiocarbamate
+Sewage algae present (choice list)
+Sex (choice list)
+Shannon & Wiener Macroinvert Taxonomic Diversity Index
+Shoot weight
+Shrub Coverage
+Side Channel (Y/N) (choice list)
+Silica
+Silica Gel Treated Hexane Extractable Material (SGT-HEM)
+Silica gel treated n-hexane extractable material
+Silicate
+Silicate/dissolved inorganic nitrogen ratio
+Silicon
+Silicon as SiO2
+Silvex isooctyl ester
+Similarity, gravid counts
+Similarity, no gravid counts
+Simocephalus
+Simpson Taxonomic Diversity Index
+Simultaneously extracted metals
+Simultaneously extracted metals/acid volatile sulfides
+Simultaneously extracted metals/acid volatile sulfides (Metals ESB based on Final Chron. Value for AVS (fOC))
+Simultaneously extracted metals minus AVS
+Site Disturbance Evident (choice list)
+Site Disturbance (text)
+Site Verified by Local Contact
+Site Verified by Topographic Map
+Sky Code (CA SWAMP) (choice list)
+Slime-forming bacteria
+Slope Variability (choice list)
+Slow Riffle
+Sludge (choice list)
+Sludge, floating - severity (choice list)
+Sludge, substrate rock/bank cover - severity (choice list)
+Small trees (choice list)
+Smicridea
+Snag surf (choice list)
+Snow Cover Present (Y/N) (choice list)
+Sodium 1H,1H,2H,2H-perfluoro1-decanesulfonate
+Sodium adsorption ratio [(Na)/(sq root of 1/2 Ca + Mg)]
+Sodium carbonate
+Sodium chlorate
+Sodium chromate(VI)
+Sodium dodecafluoro-3H-4,8-dioxanonanoate
+Sodium methyldithiocarbamate
+Sodium, percent total cations
+Sodium, Percent Total Cations
+Sodium perfluoro-1-(1,2,3,4-13C4)octanesulfonate
+Sodium perfluoro-1-[1,2,3,4-18O2]octanesulfonate
+Sodium perfluoro-1-(2,3,4-13C)butanesulfonate
+Sodium perfluorodecanesulfonate
+Soft/Small Sediment Present (Y/N) (choice list)
+Soil ammonium content
+Soil Color Change after Exposure to Air (Y/N) (choice list)
+Soil Conductivity
+Soil Layer (choice list)
+Soil Metric Color (Moist): Chroma
+Soil Metric Color (Moist): Hue
+Soil Metric Color (Moist): Value
+Soil Organic Matter
+Soil Saturation Evidence: Crayfish burrows (choice list)
+Soil Saturation Evidence: Dry season water table (choice list)
+Soil Saturation Evidence: Fiddler crab burrows (choice list)
+Soil Saturation Evidence: Hydrogen sulfide odor (choice list)
+Soil Saturation Evidence: Oxidized rhizospheres along living roots (choice list)
+Soil Saturation Evidence: Presence of reduced iron (choice list)
+Soil Saturation Evidence: Recent iron reduction in tilled soils (choice list)
+Soil Saturation Evidence: Salt deposits (choice list)
+Soil Saturation Evidence: Thin muck surface (choice list)
+Soil Water
+Solar irradiation, local
+Soluble Reactive Phosphorus (SRP)
+Species Individual Count (choice list)
+Species Rank
+Specific conductance
+Specific Conductance, Calculated/Measured Ratio
+Specific conductivity
+Specific conductivity***retired***use Specific conductance
+Specific drawdown capacity
+Specific gravity
+Specific UV Absorbance at 254 nm
+Specific UV Absorbance at 254 nm, corrected for Fe
+Spike Recovery
+Spirodiclofen
+Split Count
+Spring, Channel Count Within 50 Meters
+Spring, Channel Description (text)
+Spring, Channel Dominant Discharge Type (choice list)
+Spring, Channel Length
+Spring, Channel Length > 50 Meters (choice list)
+Spring, Channel Present (Y/N) (choice list)
+Spring Depth to Water
+Spring, Flow Affected (choice list)
+Spring, Flowing Channel Length
+Spring, Flowing Channel Length > 50 Meters (choice list)
+Spring, Flow Modification Active (choice list)
+Spring, Flow Modification (choice list)
+Spring, Flow Status (choice list)
+Spring, % Flow Volume Affected by Modification
+Spring, Measurable Discharge (Y/N) (choice list)
+Spring, Multiple Orifices (Y/N) (choice list)
+Spring, Orifice Description (text)
+Spring, Other Springs Within 0.5 Miles (Y/N) (choice list)
+Spring, Pool Surface Stage From a Fixed Reference Point
+Spring Type (choice list)
+Spring, Visual Estimate of Mixing (choice list)
+Stactobiella
+Staphylococcus
+Staphylococcus aureus
+Stearic acid
+Stenochironomus
+Stictochironomus
+Storm water flow
+Storm water flow (choice list)
+Straight run wide cut kerosene (petroleum)
+Stream bankfull width
+Stream Bed Color (choice list)
+Stream condition (text)
+Stream Cross-Sectional Area
+Stream depth (choice list)
+Stream flow
+Stream flow (choice list)
+Stream flow, direction
+Stream flow, instantaneous
+Stream flow, max, storm event
+Stream flow, mean, storm event
+Stream flow, median, storm event
+Stream Mixing Condition (choice list)
+Stream physical appearance (choice list)
+Stream Physical Appearance, Minnesota (choice list)
+Stream Reach Average - Canopy Cover % (Densiometer)
+Stream recreational suitability (choice list)
+Stream Unit Type (choice list)
+Stream velocity (choice list)
+Stream water level
+Stream wetted width
+Stream width (choice list)
+Stream width measure
+Streptococcus
+Strong acids
+Strontium Radionuclides
+Stygonectes
+Subdominant Substrate Description (text)
+Submerged Cover (%)
+Substrate algae, % (choice list)
+Substrate algae color
+Substrate-bedrock
+Substrate (choice list)
+Substrate - clay
+Substrate - clay/fine partic. org. matt.
+Substrate, clay, medium
+Substrate - claypan soil
+Substrate - cobbles
+Substrate - cobbles, large
+Substrate - cobbles, medium
+Substrate - cobbles, small
+Substrate Description (text)
+Substrate - detritus - coarse particulate
+Substrate Dominant, Channel (choice list)
+Substrate Dominant, Transect (choice list)
+Substrate - gravel, coarse
+Substrate - gravel, very coarse
+Substrate - miscellaneous other
+Substrate - sand, coarse
+Substrate - sand, very coarse
+Substrate - sediment thickness
+Substrate - silt clay (<0.0625 mm)
+Substrate - silt/clay mix
+Substrate - silt, coarse
+Substrate Size Class, Midpoint
+Substrate Size Class, Transect
+Substrate Subdominant, Transect (choice list)
+Substrate Type (choice list)
+Substrate - Woody Debris
+Subsystem classification stream type (choice list)
+Sucralose
+Sucralose-d6
+Suite of PCBs for IADN
+Suite of PCBs from Ind. Univ.
+Suite of PCBs in air from Hoff, 1999
+Sulfachloropyridazine
+Sulfamethazine-13C6
+Sulfamethoxazole-13C6
+sulfatase (corrected for carbon content)
+Sulfentrazone 3-carboxylic acid
+Sulfur HCl Residue
+Sulfur, organic
+Sulfur Organic Residual Mod
+Sulfur, pyritic
+Sum of cations
+Surface algae, % (choice list)
+Surface algae color
+Surface area
+Surface Cover, Species (choice list)
+Surface Observation: High water table (choice list)
+Surface Observation: Soil saturation (choice list)
+Surface Observation: Surface water (choice list)
+Surface tension
+Surfactants
+Surfactants, anionic
+Surfactants, unspecified mix
+Surrogate Recovery
+Suspended sediment concentration (SSC)
+Suspended Sediment Concentration (SSC)
+Suspended Sediment Discharge
+Swep
+Symbiocladius
+Symphitopsyche
+Synchaeta
+Synclita
+syn-Dechlorane Plus
+Synorthocladius
+Tanaidacea
+Taxonomic Diversity, Shannon-Weaver Index
+Taxonomic Evenness
+Taxonomic Richness
+Taxonomic Richness, Ephemeroptera, Plecoptera, Tricoptera
+Taxon Present (Y/N) (choice list)
+TCEP-d12
+Tebuconazole
+Tebuconazole-d6
+Tebuconazole tert-Butylhydroxy
+Tebuthiuron Transformation Product 108
+Technetium-99
+Tecnazene
+Tefluthrin acid benzyl ester
+Tefluthrin acid pentafluorobenzyl ester
+Telmatoscopus
+Temperature difference
+Temperature, water
+Temperature, wet bulb
+Terbacil
+Terrace height
+Terrace width
+tert-Butyl acetate
+Testosterone glucuronide
+Tetrabromophthalic anhydride
+Tetrachlorobenzene
+Tetrachlorobiphenyl
+Tetrachlorodibenzofuran
+Tetrachlorodibenzo-p-dioxin
+Tetrachloroethane
+Tetrachloroethylene
+Tetrachloroguaiacol
+Tetrachloro-m-xylene
+Tetrachlorophenol
+Tetrachlorvinphos
+Tetrachlorvinphos (mixed isomers)
+Tetraconazole
+Tetracontane
+Tetracosane
+Tetracycline
+Tetracycline-D6
+Tetradecachloro-m-terphenyl
+Tetradecane
+Tetradecylbenzene
+Tetrahydrocannabinol
+Tetratriacontane
+Thalweg Bar Present
+Thalweg Bar Width
+Thalweg Depth
+Thalweg Depth by Pole
+Thalweg Depth by Sonar
+Thalweg Increment
+Thalweg Wetted Width
+Theophylline-13C1-15N2
+Thermocline Present
+Thiacloprid
+Thiencarbazone-methyl
+Thiobencarb
+Thiobencarb-d10
+Thiocyanate
+Thiocyanic acid
+Thiodicarb
+Ticlopidine
+Tide stage (choice list)
+Tilmicosin
+Tolerance index
+Toluene diisocyanate
+Toluic acid
+Top of bank cross-sectional area
+Topsoil Nitrogen Content
+Torrent Deposition-Massive deposits of sediment, logs, and debris in the reach (Y/N) (choice list)
+Torrent Deposition-Stream has begun to erode newly laid matrix supported deposits (Y/N) (choice list)
+Torrent Scouring and Deposition-No evidence (Y/N) (choice list)
+Torrent Scouring-Channel has little evidence of pool-riffle structure (Y/N) (choice list)
+Torrent Scouring-Downstream of scoured reach are massive deposits of sediment and debris (Y/N) (choice list)
+Torrent Scouring-Riparian trees have fallen in channel due to scouring near their roots (Y/N) (choice list)
+Torrent Scouring-Riparian trees have fresh bark scars unbelievably high above the channel (Y/N) (choice list)
+Torrent Scouring-Stream channel is scoured down to bedrock for substantial portion of reach (Y/N) (choice list)
+Torrent Scouring-Stream channel recently devegetated two or more times the width of low flow channel (Y/N) (choice list)
+Torrent Scouring-Stream substrate cobbles or large gravel particles are NOT imbricated (Y/N) (choice list)
+Torrent Scouring-There are gravel or cobble berms (little levees) above bankfull level (Y/N) (choice list)
+Total BHCs + Lindane
+Total carbon
+Total Coliform
+Total Dichloro Biphenyls
+Total Heptachloro Biphenyls
+Total Hexachloro Biphenyls
+Total Hexachloronaphthalene
+Total Kjeldahl nitrogen (Organic N & NH3)
+Total microcystins plus nodularins
+Total Monochloro Biphenyls
+Total Nitrogen, mixed forms (NH3), (NH4), organic, (NO2) and (NO3)
+Total Nonachloro Biphenyls
+Total nonfecal coliform
+Total Octachloro Biphenyls
+Total PAHs, high wt
+Total PAHs, low wt
+Total Particulate Carbon
+Total Particulate Matter
+Total Particulate Nitrogen
+Total Particulate Organic Carbon
+Total Particulate Organic Nitrogen***retired***use TOTAL NITROGEN, MIXED FORMS with speciation AS N and fraction SUSPENDED
+Total Particulate Phosphorus
+Total PCBs
+Total PCBs + PCTs
+Total PCB TEQ, Mammalian
+total PCNs
+Total Pentachloro Biphenyls
+Total Petroleum Hydrocarbon - Extended Range Organ
+Total Petroleum Hydrocarbons (C10-C40)
+Total Petroleum Hydrocarbons (C6-C32 TPH)
+Total Petroleum Hydrocarbons - TPH GRO Extraction
+Total Sample Weight
+Total Suspended Particulate Matter
+Total Tetrachloro Biphenyls
+Total Trichloro Biphenyls
+Toxaphene Cl10
+Toxaphene Cl6
+Toxaphene Cl7
+Toxaphene Cl8
+Toxaphene Cl9
+Toxicity acute
+Toxicity microtox EC50
+Toxicity, sediment, Ampelisca abdita, significant (choice list)
+Toxicity, sediment, Ampelisca abdita, survival**retired**useBiologicalSample,SubjectTaxon,IntentToxicity
+Toxicity sediment control survival
+Toxicity, sediment, Leptocheirus plumulosus, survival**retired**useBiologicalSample,SubjectTaxon,IntentToxicity
+Toxicity, sediment, microtox, Vibrio fischeri, EC50**retired**useBiologicalSample,SubjectTaxon,IntentToxicity
+Toxicity sediment survival
+Toxicity water LC50
+Toxicity water norm embryo
+Trail Disturbance (choice list)
+Tralkoxydim acid
+trans-1,2-Cyclohexanediol
+trans-1,2-Dichloroethylene
+trans-1,2-Dichloropropene
+trans-1,3-Dichloropropene
+trans-1,3-Dichloropropene-d4
+trans-1,4-Dichloro-2-butene
+trans-Chlordane
+trans-Crotonaldehyde
+Transect
+Transect Spacing - Actual
+Transect Spacing - Intended
+Transmittance, Horizontal
+trans-Nonachlor
+Transparency, Secchi tube with disk
+Transparency, tube with disk
+Transphilic fraction of organic carbon
+trans-Propiconazole
+Treatment category
+Tree Coverage
+Trenbolone acetate
+Triacontane
+Triacontane-D62
+Triazines mixture, unspecified
+Tribromoacetaldehyde
+Tribromoacetonitrile
+Tributyltin chloride
+Tricamba
+Trichlorfon
+Trichloro-1,3-butadiene
+Trichloroacetic acid
+Trichloroacetic acid, pent-2-en-4-ynyl ester
+Trichloroacetonitrile
+Trichlorobenzene
+Trichlorobiphenyl
+Trichloroethane
+Trichloroethylene
+Trichloronaphthalene
+Trichloronate
+Trichlorophenol
+Trichloropropane
+Trichloropropene sulfonic acid ethyl ester
+Trichlorotrifluoroethane
+Trichocerca
+Trichocladius
+Trichoptera
+Trichotanypus
+Tricladida
+Triclocarban
+Triclocarban-13C6
+Triclopyr
+Triclopyr-butotyl
+Triclosan
+Triclosan-d3
+Triclosan methyl ether
+Tricosane
+Tricosanol
+Tricresyl phosphate
+Tricyclazole
+Tricyclo[3.3.1.13,7]decane
+Tridecane
+Tridecanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,13-pentacosafluoro-***retired***use Perfluorotridecanoic acid
+Triethyl citrate
+Triethylene glycol monobutyl ether
+Trifloxystrobin acid
+Trimethoprim-13C3
+Trimethylcyclohexene
+Trinexapac-Ethyl
+Tri-o-cresyl phosphate
+Tripentyltin chloride
+Tripropyltin chloride
+Tris(1,3-dichloro-2-propyl)phosphate
+Tris(1,3-dichloro-2-propyl) Phosphate-d15
+Tris(1-chloro-2-propyl) phosphate
+tris(1-Chloropropan-2-yl) phosphate-d18
+Tris(2-chloroethyl) phosphate
+Trissocladius
+Triticonazole
+Tritriacontane
+Tropocyclops
+Tubificidae
+Turbidity severity (choice list)
+Unconfined Compression
+Unconfined compressive strength
+Undecane
+Undecanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-heneicosafluoro-***retired***use Perfluoroundecanoic acid
+% undercut bank
+Undercut Banks (%)
+Understory Cover
+Understory Herbaceous (choice list)
+Unknown Arsenic Species
+Unknown Selenium Species
+Unnatural bottom deposits (choice list)
+Unnatural color (choice list)
+Unnatural floating debris (choice list)
+Unnatural odor (choice list)
+Unnatural oil (choice list)
+Unnatural plant or algal growth (choice list)
+Unnatural turbidity (choice list)
+Uric acid
+USDA Soil Texture Classification (choice list)
+USEPA Habitat score
+Utermohl concentration factor
+UV Absorption, relative conc. of organic constituents
+Valacyclovir
+Valeric acid
+Valley Width
+Valley Width Index
+Velocity-discharge
+Velocity - stream
+Venice Salinity Category (choice list)
+Verrucarin A
+Vertical Height from waterline to high water mark
+Viable seed count
+Viable seed weight
+Vinclozolin
+Vine Coverage
+Vinyl acetate
+Vinyl chloride
+Vinyl chloride-d3
+Virginiamycin
+Virginiamycin M1
+Viruses (enteric)
+Voucher Collected (Y/N) (choice list)
+Warfarin
+Warfarin-d5
+Water
+Water appearance (text)
+Waterbody aesthetically degraded (Y/N) (choice list)
+Water Clarity
+Water Color (choice list)
+Water Column Habitat Type (%)
+Water content of snow
+Watercraft Observed
+Water level
+Water level in relation to reference point
+Water level in well, depth from a reference point
+Water level in well during pumping, MSL
+Water level in well, MSL
+Water level (probe)
+Water level reference point elevation
+Water Odor (choice list)
+Water Pressure
+Water Quality Index
+Watershed, predominant surrounding land use
+Water surface slope longitudinally
+Water transparency, Secchi disc
+Wave height
+Wave height (WMO code 1555) (choice list)
+Weak, dissociable cyanide
+Weather comments (text)
+Weather condition, now
+Weather condition past 24 hours
+Weather condition (WMO code 4501) (choice list)
+Weather condition (WMO code 4677) (choice list)
+Weight
+Weight, volatile portion
+Well condition (choice list)
+Wet Bulk Density of Soils
+Wetted Width
+Whirling Disease Present (Y/N) (choice list)
+Width
+Wiedemannia
+Wildlife present (Y/N) (choice list)
+Wildlife Trampling or Grazing Disturbance (choice list)
+Wind Condition (choice list)
+Wind direction (direction from, expressed 0-360 deg)
+Wind direction from (choice list)
+Wind force, Beaufort scale
+Wind Speed (choice list)
+Wind Speed Severity (choice list)
+Wind speed, vertical
+Wind velocity
+Withdrawal rate of ground water
+Wood class (choice list)
+Wood creosote
+Woody Canopy Type (choice list)
+Woody Ground Coverage shrubs (choice list)
+Woody Ground Coverage Type (choice list)
+Woody Understory Grasses (choice list)
+Woody Understory shrubs (choice list)
+Woody Understory Type (choice list)
+Wormaldia
+Xenochironomus
+Zinc
+Zinc-65
+Zinc-67
+Zinc-68
+Zinc bacitracin
+Zinc phosphide
+Zirconium
+Zirconium-95
+Zirconium/Niobium-95
+Zolpidem phenyl-4-carboxylic acid
+Zone of Influence

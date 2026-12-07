@@ -52,7 +52,7 @@
     - "Total Particulate Matter"
     - "Suspended Sediment Concentration (SSC)"
     
-  true_color:
+  water_color:
     - "Color"
     - "Apparent color"
     - "True color"

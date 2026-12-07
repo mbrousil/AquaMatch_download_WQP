@@ -42,8 +42,8 @@ p1_targets_list <- list(
   ),
   
   tar_target(
-    name = p1_wqp_params_tc,
-    command = p1_wqp_params["true_color"]
+    name = p1_wqp_params_wc,
+    command = p1_wqp_params["water_color"]
   ),
   
   # Secchi disk depth
@@ -111,12 +111,12 @@ p1_targets_list <- list(
     error = "stop"
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p1_wqp_params_file_tc,
-    command = export_single_file(target = p1_wqp_params_tc,
-                                 drive_path = p0_tc_output_path,
-                                 stable = p0_workflow_config$tc_create_stable,
+    name = p1_wqp_params_file_wc,
+    command = export_single_file(target = p1_wqp_params_wc,
+                                 drive_path = p0_wc_output_path,
+                                 stable = p0_workflow_config$wc_create_stable,
                                  google_email = p0_workflow_config$google_email,
                                  date_stamp = p0_date_stamp),
     packages = c("tidyverse", "googledrive"),
@@ -168,10 +168,10 @@ p1_targets_list <- list(
   ),
   
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p1_char_names_crosswalk_tc,
-    command = crosswalk_characteristics(p1_wqp_params_tc)
+    name = p1_char_names_crosswalk_wc,
+    command = crosswalk_characteristics(p1_wqp_params_wc)
   ),
   
   # SDD
@@ -244,12 +244,12 @@ p1_targets_list <- list(
   ),
   
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p1_char_names_crosswalk_tc_file,
-    command = export_single_file(target = p1_char_names_crosswalk_tc,
-                                 drive_path = p0_tc_output_path,
-                                 stable = p0_workflow_config$tc_create_stable,
+    name = p1_char_names_crosswalk_wc_file,
+    command = export_single_file(target = p1_char_names_crosswalk_wc,
+                                 drive_path = p0_wc_output_path,
+                                 stable = p0_workflow_config$wc_create_stable,
                                  google_email = p0_workflow_config$google_email,
                                  date_stamp = p0_date_stamp),
     packages = c("tidyverse", "googledrive"),
@@ -305,10 +305,10 @@ p1_targets_list <- list(
     packages = c("tidyverse", "xml2")
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p1_char_names_tc,
-    command = filter_characteristics(p1_char_names_crosswalk_tc,
+    name = p1_char_names_wc,
+    command = filter_characteristics(p1_char_names_crosswalk_wc,
                                      p0_param_groups_select),
     packages = c("tidyverse", "xml2")
   ),
@@ -351,9 +351,9 @@ p1_targets_list <- list(
   ),
   
   tar_file(
-    name = p1_similar_char_names_tc_txt,
-    command = find_similar_characteristics(p1_char_names_tc,
-                                           "tcorophyll",
+    name = p1_similar_char_names_wc_txt,
+    command = find_similar_characteristics(p1_char_names_wc,
+                                           "wc",
                                            "1_inventory/out"),
     packages = c("tidyverse", "xml2")
   ),
@@ -468,19 +468,19 @@ p1_targets_list <- list(
     packages = c("tidyverse", "retry", "sf", "dataRetrieval", "units")
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p1_wqp_inventory_tc,
+    name = p1_wqp_inventory_wc,
     command = {
       # inventory_wqp() requires grid and char_names as inputs, but users can 
       # also pass additional arguments to WQP, e.g. sampleMedia or siteType, using 
       # wqp_args. Below, wqp_args is defined in _targets.R. See documentation
       # in 1_fetch/src/get_wqp_inventory.R for further details.
       inventory_wqp(grid = p1_global_grid_aoi,
-                    char_names = p1_char_names_tc,
+                    char_names = p1_char_names_wc,
                     wqp_args = p0_wqp_args)
     },
-    pattern = cross(p1_global_grid_aoi, p1_char_names_tc),
+    pattern = cross(p1_global_grid_aoi, p1_char_names_wc),
     error = "continue",
     packages = c("tidyverse", "retry", "sf", "dataRetrieval", "units")
   ),
@@ -544,10 +544,10 @@ p1_targets_list <- list(
     command = subset_inventory(p1_wqp_inventory_sdd, p1_AOI_sf)
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p1_wqp_inventory_aoi_tc,
-    command = subset_inventory(p1_wqp_inventory_tc, p1_AOI_sf)
+    name = p1_wqp_inventory_aoi_wc,
+    command = subset_inventory(p1_wqp_inventory_wc, p1_AOI_sf)
   ),
   
   
@@ -621,12 +621,12 @@ p1_targets_list <- list(
     error = "stop"
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p1_wqp_inventory_aoi_tc_file,
-    command = export_single_file(target = p1_wqp_inventory_aoi_tc,
-                                 drive_path = p0_tc_output_path,
-                                 stable = p0_workflow_config$tc_create_stable,
+    name = p1_wqp_inventory_aoi_wc_file,
+    command = export_single_file(target = p1_wqp_inventory_aoi_wc,
+                                 drive_path = p0_wc_output_path,
+                                 stable = p0_workflow_config$wc_create_stable,
                                  google_email = p0_workflow_config$google_email,
                                  date_stamp = p0_date_stamp),
     packages = c("tidyverse", "googledrive"),
@@ -672,10 +672,10 @@ p1_targets_list <- list(
                                       "1_inventory/log/sdd_summary_wqp_inventory.csv")
   ),
   
-  # True Color
+  # Water Color
   tar_file(
-    name = p1_wqp_inventory_tc_summary_csv,
-    command = summarize_wqp_inventory(p1_wqp_inventory_aoi_tc,
-                                      "1_inventory/log/tc_summary_wqp_inventory.csv")
+    name = p1_wqp_inventory_wc_summary_csv,
+    command = summarize_wqp_inventory(p1_wqp_inventory_aoi_wc,
+                                      "1_inventory/log/wc_summary_wqp_inventory.csv")
   )
 )

@@ -57,6 +57,15 @@ inventory_wqp <- function(grid, char_names, wqp_args = NULL, max_tries = 3){
   }) %>%
     bind_rows()
   
+  # Early exit if no data is returned during the inventory
+  if (nrow(wqp_inventory) == 0) {
+    wqp_inventory_out <- wqp_inventory %>%
+      # Add the missing column as character to maintain the expected schema
+      mutate(HorizontalCoordinateReferenceSystemDatumName = character())
+    
+    return(wqp_inventory_out)
+  }
+  
   # Fetch missing CRS information from WQP. Note that an empty query will not
   # contain CRS information. In the event that the lines below throw an error, 
   # "Column `HorizontalCoordinateReferenceSystemDatumName` doesn't exist", return

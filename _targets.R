@@ -63,7 +63,7 @@ config_targets <- list(
     name = p0_param_groups_select,
     command = c(
       # "chlorophyll", "doc", "sdd", "tss", "cdom",
-      "true_color")
+      "water_color")
   ),
   
   
@@ -181,11 +181,11 @@ config_targets <- list(
   ), 
   
   tar_target(
-    name = p0_tc_output_path,
+    name = p0_wc_output_path,
     command = {
       p0_check_drive_paths
       paste0(p0_workflow_config$drive_project_folder,
-             "true_color/")
+             "water_color/")
       
     }
   )

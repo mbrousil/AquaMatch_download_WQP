@@ -122,10 +122,10 @@ p2_targets_list <- list(
                 by = "CharacteristicName")
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p2_site_counts_tc,
-    command = p1_wqp_inventory_aoi_tc %>%
+    name = p2_site_counts_wc,
+    command = p1_wqp_inventory_aoi_wc %>%
       # Hold onto location info, grid_id, characteristic, and provider data
       # and use them for grouping
       group_by(MonitoringLocationIdentifier, lon, lat, datum, grid_id,
@@ -135,7 +135,7 @@ p2_targets_list <- list(
                 .groups = "drop") %>%
       # Add the overarching parameter names to the dataset
       left_join(x = .,
-                y = p1_wqp_params_tc %>%
+                y = p1_wqp_params_wc %>%
                   map2_df(.x,
                           .y = names(.),
                           .f = ~{
@@ -211,12 +211,12 @@ p2_targets_list <- list(
     error = "stop"
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p2_site_counts_tc_file,
-    command = export_single_file(target = p2_site_counts_tc,
-                                 drive_path = p0_tc_output_path,
-                                 stable = p0_workflow_config$tc_create_stable,
+    name = p2_site_counts_wc_file,
+    command = export_single_file(target = p2_site_counts_wc,
+                                 drive_path = p0_wc_output_path,
+                                 stable = p0_workflow_config$wc_create_stable,
                                  google_email = p0_workflow_config$google_email,
                                  date_stamp = p0_date_stamp),
     cue = tar_cue("always"),
@@ -275,10 +275,10 @@ p2_targets_list <- list(
     packages = c("tidyverse", "MESS")
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p2_site_counts_grouped_tc,
-    command = add_download_groups(p2_site_counts_tc, 
+    name = p2_site_counts_grouped_wc,
+    command = add_download_groups(p2_site_counts_wc, 
                                   max_sites = 100,
                                   max_results = 250000) %>%
       group_by(download_grp) %>%
@@ -375,13 +375,13 @@ p2_targets_list <- list(
     packages = c("dataRetrieval", "tidyverse", "sf", "retry")
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p2_wqp_data_aoi_tc,
-    command = fetch_wqp_data(p2_site_counts_grouped_tc,
-                             char_names = unique(p2_site_counts_grouped_tc$CharacteristicName),
+    name = p2_wqp_data_aoi_wc,
+    command = fetch_wqp_data(p2_site_counts_grouped_wc,
+                             char_names = unique(p2_site_counts_grouped_wc$CharacteristicName),
                              wqp_args = p0_wqp_args),
-    pattern = map(p2_site_counts_grouped_tc),
+    pattern = map(p2_site_counts_grouped_wc),
     error = "continue",
     format = "feather",
     packages = c("dataRetrieval", "tidyverse", "sf", "retry")
@@ -434,10 +434,10 @@ p2_targets_list <- list(
     error = "stop"
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p2_wqp_data_aoi_tc_anon,
-    command = anonymize_text(p2_wqp_data_aoi_tc),
+    name = p2_wqp_data_aoi_wc_anon,
+    command = anonymize_text(p2_wqp_data_aoi_wc),
     packages = "tidyverse",
     error = "stop"
   ),
@@ -515,12 +515,12 @@ p2_targets_list <- list(
     error = "stop"
   ),
   
-  # True Color
+  # Water Color
   tar_target(
-    name = p2_wqp_data_aoi_tc_file,
-    command = export_single_file(target = p2_wqp_data_aoi_tc_anon,
-                                 drive_path = p0_tc_output_path,
-                                 stable = p0_workflow_config$tc_create_stable,
+    name = p2_wqp_data_aoi_wc_file,
+    command = export_single_file(target = p2_wqp_data_aoi_wc_anon,
+                                 drive_path = p0_wc_output_path,
+                                 stable = p0_workflow_config$wc_create_stable,
                                  google_email = p0_workflow_config$google_email,
                                  date_stamp = p0_date_stamp,
                                  feather = TRUE),
@@ -574,12 +574,12 @@ p2_targets_list <- list(
                                      "2_download/log/sdd_summary_wqp_data.csv")
   ),
   
-  # True Color
+  # Water Color
   tar_file(
-    name = p2_wqp_data_tc_summary_csv,
-    command = summarize_wqp_download(wqp_inventory_summary_csv = p1_wqp_inventory_tc_summary_csv,
-                                     wqp_data = p2_wqp_data_aoi_tc_anon,
-                                     "2_download/log/tc_summary_wqp_data.csv")
+    name = p2_wqp_data_wc_summary_csv,
+    command = summarize_wqp_download(wqp_inventory_summary_csv = p1_wqp_inventory_wc_summary_csv,
+                                     wqp_data = p2_wqp_data_aoi_wc_anon,
+                                     "2_download/log/wc_summary_wqp_data.csv")
   ),
   
   
@@ -663,15 +663,15 @@ p2_targets_list <- list(
     packages = c("tidyverse", "googledrive")
   ),
   
-  # True Color
+  # Water Color
   tar_file_read(
-    name = p2_tc_drive_ids,
+    name = p2_wc_drive_ids,
     command = get_file_ids(google_email = p0_workflow_config$google_email,
-                           drive_folder = p0_tc_output_path,
-                           file_path = "2_download/out/tc_drive_ids.csv",
+                           drive_folder = p0_wc_output_path,
+                           file_path = "2_download/out/wc_drive_ids.csv",
                            # Optional, indicates that this step depends on another
                            # target finishing first
-                           depend = p2_wqp_data_aoi_tc_file
+                           depend = p2_wqp_data_aoi_wc_file
     ),
     read = read_csv(file = !!.x),
     cue = tar_cue("always"),
