@@ -146,6 +146,30 @@ p2_targets_list <- list(
   ),
   
   
+  # Alkalinity
+  tar_target(
+    name = p2_site_counts_alk,
+    command = p1_wqp_inventory_aoi_alk %>%
+      # Hold onto location info, grid_id, characteristic, and provider data
+      # and use them for grouping
+      group_by(MonitoringLocationIdentifier, lon, lat, datum, grid_id,
+               CharacteristicName, ProviderName) %>%
+      # Count the number of rows per group
+      summarize(results_count = sum(resultCount, na.rm = TRUE),
+                .groups = "drop") %>%
+      # Add the overarching parameter names to the dataset
+      left_join(x = .,
+                y = p1_wqp_params_alk %>%
+                  map2_df(.x,
+                          .y = names(.),
+                          .f = ~{
+                            tibble(CharacteristicName = .x,
+                                   parameter = .y)
+                          }),
+                by = "CharacteristicName")
+  ),
+  
+  
   # Export site counts ------------------------------------------------------
   
   # Use {googledrive} to upload the site counts data, which will be needed in
@@ -217,6 +241,18 @@ p2_targets_list <- list(
     command = export_single_file(target = p2_site_counts_wc,
                                  drive_path = p0_wc_output_path,
                                  stable = p0_workflow_config$wc_create_stable,
+                                 google_email = p0_workflow_config$google_email,
+                                 date_stamp = p0_date_stamp),
+    cue = tar_cue("always"),
+    error = "stop"
+  ),
+  
+  # Alkalinity
+  tar_target(
+    name = p2_site_counts_alk_file,
+    command = export_single_file(target = p2_site_counts_alk,
+                                 drive_path = p0_alk_output_path,
+                                 stable = p0_workflow_config$alk_create_stable,
                                  google_email = p0_workflow_config$google_email,
                                  date_stamp = p0_date_stamp),
     cue = tar_cue("always"),
@@ -299,6 +335,17 @@ p2_targets_list <- list(
     packages = c("tidyverse", "MESS")
   ),
   
+  # Alkalinity
+  tar_target(
+    name = p2_site_counts_grouped_alk,
+    command = add_download_groups(p2_site_counts_alk, 
+                                  max_sites = 100,
+                                  max_results = 250000) %>%
+      group_by(download_grp) %>%
+      tar_group(),
+    iteration = "group",
+    packages = c("tidyverse", "MESS")
+  ),
   
   # Fetch WQP data ----------------------------------------------------------
   
@@ -387,6 +434,18 @@ p2_targets_list <- list(
     packages = c("dataRetrieval", "tidyverse", "sf", "retry")
   ),
   
+  # Alkalinity
+  tar_target(
+    name = p2_wqp_data_aoi_alk,
+    command = fetch_wqp_data(p2_site_counts_grouped_alk,
+                             char_names = unique(p2_site_counts_grouped_alk$CharacteristicName),
+                             wqp_args = p0_wqp_args),
+    pattern = map(p2_site_counts_grouped_alk),
+    error = "continue",
+    format = "feather",
+    packages = c("dataRetrieval", "tidyverse", "sf", "retry")
+  ),
+  
   
   # Remove Personal Information from WQP data text columns ------------------
   # There are a few instances where organizations have submitted columns containing
@@ -438,6 +497,14 @@ p2_targets_list <- list(
   tar_target(
     name = p2_wqp_data_aoi_wc_anon,
     command = anonymize_text(p2_wqp_data_aoi_wc),
+    packages = "tidyverse",
+    error = "stop"
+  ),
+  
+  # Alkalinity
+  tar_target(
+    name = p2_wqp_data_aoi_alk_anon,
+    command = anonymize_text(p2_wqp_data_aoi_alk),
     packages = "tidyverse",
     error = "stop"
   ),
@@ -529,6 +596,20 @@ p2_targets_list <- list(
     error = "stop"
   ),
   
+  # Alkalinity
+  tar_target(
+    name = p2_wqp_data_aoi_alk_file,
+    command = export_single_file(target = p2_wqp_data_aoi_alk_anon,
+                                 drive_path = p0_alk_output_path,
+                                 stable = p0_workflow_config$alk_create_stable,
+                                 google_email = p0_workflow_config$google_email,
+                                 date_stamp = p0_date_stamp,
+                                 feather = TRUE),
+    packages = c("tidyverse", "googledrive", "feather"),
+    cue = tar_cue("always"),
+    error = "stop"
+  ),
+  
   
   # Summarize WQP pull ------------------------------------------------------
   
@@ -580,6 +661,14 @@ p2_targets_list <- list(
     command = summarize_wqp_download(wqp_inventory_summary_csv = p1_wqp_inventory_wc_summary_csv,
                                      wqp_data = p2_wqp_data_aoi_wc_anon,
                                      "2_download/log/wc_summary_wqp_data.csv")
+  ),
+  
+  # Alkalinity
+  tar_file(
+    name = p2_wqp_data_alk_summary_csv,
+    command = summarize_wqp_download(wqp_inventory_summary_csv = p1_wqp_inventory_alk_summary_csv,
+                                     wqp_data = p2_wqp_data_aoi_alk_anon,
+                                     "2_download/log/alk_summary_wqp_data.csv")
   ),
   
   
@@ -672,6 +761,21 @@ p2_targets_list <- list(
                            # Optional, indicates that this step depends on another
                            # target finishing first
                            depend = p2_wqp_data_aoi_wc_file
+    ),
+    read = read_csv(file = !!.x),
+    cue = tar_cue("always"),
+    packages = c("tidyverse", "googledrive")
+  ), 
+  
+  # Alkalinity
+  tar_file_read(
+    name = p2_alk_drive_ids,
+    command = get_file_ids(google_email = p0_workflow_config$google_email,
+                           drive_folder = p0_alk_output_path,
+                           file_path = "2_download/out/alk_drive_ids.csv",
+                           # Optional, indicates that this step depends on another
+                           # target finishing first
+                           depend = p2_wqp_data_aoi_alk_file
     ),
     read = read_csv(file = !!.x),
     cue = tar_cue("always"),

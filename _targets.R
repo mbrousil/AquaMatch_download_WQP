@@ -62,8 +62,8 @@ config_targets <- list(
   tar_target(
     name = p0_param_groups_select,
     command = c(
-      # "chlorophyll", "doc", "sdd", "tss", "cdom",
-      "water_color")
+      # "chlorophyll", "doc", "sdd", "tss", "cdom", "water_color",
+      "alkalinity")
   ),
   
   
@@ -186,10 +186,17 @@ config_targets <- list(
       p0_check_drive_paths
       paste0(p0_workflow_config$drive_project_folder,
              "water_color/")
-      
+    }
+  ), 
+  
+  tar_target(
+    name = p0_alk_output_path,
+    command = {
+      p0_check_drive_paths
+      paste0(p0_workflow_config$drive_project_folder,
+             "alkalinity/")
     }
   )
-  
 )
 
 

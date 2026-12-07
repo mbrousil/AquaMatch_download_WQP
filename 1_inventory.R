@@ -17,7 +17,13 @@ p1_targets_list <- list(
     packages = "yaml"
   ),
   
-  # Break out chlorophyll param data
+  # Break out alkalinity param data
+  tar_target(
+    name = p1_wqp_params_alk,
+    command = p1_wqp_params["alkalinity"]
+  ),
+  
+  # Chlorophyll
   tar_target(
     name = p1_wqp_params_chl,
     command = p1_wqp_params["chlorophyll"]
@@ -58,6 +64,19 @@ p1_targets_list <- list(
   # Use {googledrive} to upload each parameter's yaml data. It will be needed in
   # the second pipeline. Then return a file containing the link as text to be 
   # accessed outside of this pipeline
+  
+  # Alkalinity
+  tar_target(
+    name = p1_wqp_params_file_alk,
+    command = export_single_file(target = p1_wqp_params_alk,
+                                 drive_path = p0_alk_output_path,
+                                 stable = p0_workflow_config$alk_create_stable,
+                                 google_email = p0_workflow_config$google_email,
+                                 date_stamp = p0_date_stamp),
+    packages = c("tidyverse", "googledrive"),
+    cue = tar_cue("always"),
+    error = "stop"
+  ),
   
   # Chlorophyll
   tar_target(
@@ -143,6 +162,12 @@ p1_targets_list <- list(
   # Format tables that indicate how various WQP characteristic names map onto 
   # each parameter name
   
+  # Alkalinity
+  tar_target(
+    name = p1_char_names_crosswalk_alk,
+    command = crosswalk_characteristics(p1_wqp_params_alk)
+  ),
+  
   # Chlorophyll
   tar_target(
     name = p1_char_names_crosswalk_chl,
@@ -181,7 +206,6 @@ p1_targets_list <- list(
   ),
   
   
-  
   # Use {googledrive} to upload the crosswalk data, which will be needed in
   # the second pipeline. Then return a file containing the link as text to be 
   # used outside of this pipeline.
@@ -190,6 +214,19 @@ p1_targets_list <- list(
   # download is forgetting to invalidate p0_workflow_config. This will cause
   # errors with export_single_file(stable = ...) because the old version of
   # p0_workflow_config doesn't contain info about the new parameter.
+  
+  # Alkalinity
+  tar_target(
+    name = p1_char_names_crosswalk_alk_file,
+    command = export_single_file(target = p1_char_names_crosswalk_alk,
+                                 drive_path = p0_alk_output_path,
+                                 stable = p0_workflow_config$alk_create_stable,
+                                 google_email = p0_workflow_config$google_email,
+                                 date_stamp = p0_date_stamp),
+    packages = c("tidyverse", "googledrive"),
+    cue = tar_cue("always"),
+    error = "stop"
+  ),
   
   # Chlorophyll
   tar_target(
@@ -273,6 +310,14 @@ p1_targets_list <- list(
   
   # Get a vector of WQP characteristic names to match parameter groups of interest
   
+  # Alkalinity
+  tar_target(
+    name = p1_char_names_alk,
+    command = filter_characteristics(p1_char_names_crosswalk_alk,
+                                     p0_param_groups_select),
+    packages = c("tidyverse", "xml2")
+  ),
+  
   # Chlorophyll
   tar_target(
     name = p1_char_names_chl,
@@ -326,6 +371,13 @@ p1_targets_list <- list(
   # the parameter groups of interest. This allows users to examine the list to
   # see if there are other parameters that they may wish to add to the yaml file
   # for each parameter, stored in p1_wqp_params.
+  tar_file(
+    name = p1_similar_char_names_alk_txt,
+    command = find_similar_characteristics(p1_char_names_alk,
+                                           "alkalinity",
+                                           "1_inventory/out"),
+    packages = c("tidyverse", "xml2")
+  ),
   tar_file(
     name = p1_similar_char_names_chl_txt,
     command = find_similar_characteristics(p1_char_names_chl,
@@ -424,6 +476,19 @@ p1_targets_list <- list(
   # combine all of the grid-scale inventories into one table. See comments above
   # target p2_wqp_data_aoi (in 2_download.R) regarding the use of error = 'continue'.
   
+  # Alkalinity
+  tar_target(
+    name = p1_wqp_inventory_alk,
+    command = {
+      inventory_wqp(grid = p1_global_grid_aoi,
+                    char_names = p1_char_names_alk,
+                    wqp_args = p0_wqp_args)
+    },
+    pattern = cross(p1_global_grid_aoi, p1_char_names_alk),
+    error = "continue",
+    packages = c("tidyverse", "retry", "sf", "dataRetrieval", "units")
+  ),
+  
   # Chlorophyll
   tar_target(
     name = p1_wqp_inventory_chl,
@@ -514,6 +579,12 @@ p1_targets_list <- list(
   
   # Subset the WQP inventory to only retain sites within the area of interest
   
+  # Alkalinity
+  tar_target(
+    name = p1_wqp_inventory_aoi_alk,
+    command = subset_inventory(p1_wqp_inventory_alk, p1_AOI_sf)
+  ),
+  
   # Chlorophyll
   tar_target(
     name = p1_wqp_inventory_aoi_chl,
@@ -555,6 +626,19 @@ p1_targets_list <- list(
   
   # Use {googledrive} to upload the inventory data, which will be needed in
   # the second pipeline
+  
+  # Alkalinity
+  tar_target(
+    name = p1_wqp_inventory_aoi_alk_file,
+    command = export_single_file(target = p1_wqp_inventory_aoi_alk,
+                                 drive_path = p0_alk_output_path,
+                                 stable = p0_workflow_config$alk_create_stable,
+                                 google_email = p0_workflow_config$google_email,
+                                 date_stamp = p0_date_stamp),
+    packages = c("tidyverse", "googledrive"),
+    cue = tar_cue("always"),
+    error = "stop"
+  ),
   
   # Chlorophyll
   tar_target(
@@ -636,6 +720,13 @@ p1_targets_list <- list(
   
   
   # Summarize the data that would come back from the WQP
+  
+  # Alkalinity
+  tar_file(
+    name = p1_wqp_inventory_alk_summary_csv,
+    command = summarize_wqp_inventory(p1_wqp_inventory_aoi_alk,
+                                      "1_inventory/log/alk_summary_wqp_inventory.csv")
+  ),
   
   # Chlorophyll
   tar_file(
