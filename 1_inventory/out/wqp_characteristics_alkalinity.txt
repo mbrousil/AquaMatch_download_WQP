@@ -1,0 +1,11 @@
+The following characteristics are already included in the WQP codes cfg file: 
+Alkalinity
+Alkalinity, bicarbonate
+Alkalinity, borate
+Alkalinity, carbonate
+Alkalinity, Hydroxide
+Alkalinity, Phenolphthalein (total hydroxide+1/2 carbonate)
+Alkalinity, total
+
+
+The following characteristics might be relevant to the selected parameter and are not included in the WQP codes cfg file: 
