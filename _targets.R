@@ -73,7 +73,7 @@ config_targets <- list(
   # see https://www.waterqualitydata.us/webservices_documentation for more information 
   tar_target(
     name = p0_wqp_args,
-    command = list(sampleMedia = c("Water", "water"),
+    command = list(sampleMedia = "Water",
                    siteType = c("Lake, Reservoir, Impoundment",
                                 "Stream",
                                 "Estuary"),
